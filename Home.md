@@ -9,10 +9,10 @@ This wiki has been open to gather information about various topics related to th
 
 ## Calendars
 
-- [[]]
+- [[Lightning for Thunderbird]]
 - …
 
 ## Contacts
 
-- [[]]
+- [[CardBook for Thunderbird]]
 - …
