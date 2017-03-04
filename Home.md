@@ -17,6 +17,6 @@ The [current documentation for 1.1.x](http://radicale.org/) can be useful, its s
 
 ## Contacts
 
-- [[CardBook for Thunderbird]]
+- [[CardBook for Thunderbird]].
 - [[MacOS Contacts]].
 - …
