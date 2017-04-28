@@ -9,6 +9,10 @@ The [current documentation for 1.1.x](http://radicale.org/) can be useful, its s
 
 # Clients configuration
 
+# Server configuration
+
+- [[Sharing Calendars]]
+
 ## Calendars
 
 - [[Lightning for Thunderbird]].
