@@ -7,11 +7,11 @@ The [current documentation for 1.1.x](http://radicale.org/) can be useful, its s
 - [[Simple installation]].
 - [[Production-ready installation]].
 
-# Clients configuration
-
 # Server configuration
 
 - [[Sharing Calendars]]
+
+# Clients configuration
 
 ## Calendars
 
