@@ -2,7 +2,7 @@ To use Fail2Ban with radicale change Logging to `INFO`
 
 Configs for fail2ban
 
-filter:
+filter http/https:
 
 ```
 [INCLUDES]
@@ -14,6 +14,21 @@ ignoreregex =
 
 [Init]
 maxlines = 4
+```
+
+filter webdav:
+
+```
+[INCLUDES]
+before = common.conf
+
+[Definition]
+failregex = ^.*Failed\slogin\sattempt.*\n^.*\n^.*\s\'\/.well\-known.*\sfrom\s\'<HOST>\'
+ignoreregex =
+
+[Init]
+maxlines = 3
+
 ```
 
 jail:
