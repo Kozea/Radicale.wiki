@@ -1,8 +1,14 @@
-*** OUTDATED - MAJOR REVIEW WILL START NEXT ***
+**PART OF THE CONTENT IS STILL OUTDATED - MAJOR REVIEW IN PROGRESS**
 
-This wiki has been open to gather information about various topics related to the **current master branch** of Radicale. This will help to write the documentation of the new [2.0.0 version](https://github.com/Kozea/Radicale/milestone/2) whose roadmap is described in #372.
+***
 
-The [current documentation for 1.1.x](http://radicale.org/) can be useful, its source in the `website` branch. The [documentation for 2.0.0](http://kozea.github.io/Radicale/) is also online and can be found in the `gh-pages` branch.
+# Radicale Major Versions
+
+|**Major Version**|**Support Status**|**Duration/Latest Release**|**Documentation**|
+|-|-|-|-|
+| 3 | active | 2020-05 -> current | https://radicale.org/v3.html |
+| 2 | no longer | 2017-05 -> 2020-05 (2.1.12) | https://radicale.org/v2.html |
+| 1 | no longer | 2016-02 -> 2020-05 (1.1.7) | https://radicale.org/v1.html |
 
 # Radicale Installation
 
