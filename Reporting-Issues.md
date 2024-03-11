@@ -1,5 +1,3 @@
-# Reporting Issue
-
 Before reporting a new issue, please:
 
 ## Item related issue
