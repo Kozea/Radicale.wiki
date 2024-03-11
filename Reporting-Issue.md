@@ -1,4 +1,4 @@
-# Report Issue
+# Reporting Issue
 
 Before reporting a new issue, please:
 
