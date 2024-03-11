@@ -1,6 +1,6 @@
-# Reporting Issue
+# Report Issue
 
-Before creating a new issue, please:
+Before reporting a new issue, please:
 
 ## Item related issue
 
