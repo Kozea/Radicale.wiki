@@ -4,9 +4,9 @@ This page should explain how to set up a small installation for personal use, wi
 - an example of SSL certificate.
 
 # Contents
-- [Setup and Verify Test CalDAV Server on Localhost:5232](https://github.com/Kozea/Radicale/wiki/Simple-installation/_edit#setup-and-verify-test-server-on-localhost5232)
+- [Setup and Verify Test CalDAV Server on Localhost:5232](#setup-and-verify-test-server-on-localhost5232)
     - If you want to become familiar with Radicale before attempting a setup
-- [Setup Real CalDAV Server on LocalNetwork:5232](https://github.com/Kozea/Radicale/wiki/Simple-installation/_edit#setup-real-caldav-server-on-localnetwork5232)
+- [Setup Real CalDAV Server on LocalNetwork:5232](#setup-real-caldav-server-on-localnetwork5232)
     - If you want to immediately begin work
     - Assumes you have OpenSSH server already up and can use "scp" command
 - Setup Real CalDAV Server on PublicIPAddress:5232
