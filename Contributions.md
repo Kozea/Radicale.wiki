@@ -34,7 +34,7 @@ isort --check --diff .
 ```
 No error should be reported!
 
-### Run "mypy"
+#### Run "mypy"
 
 ```
 python -c 'import importlib.util, subprocess, sys; importlib.util.find_spec("mypy") and sys.exit(subprocess.run(["mypy", "."]).returncode)'
