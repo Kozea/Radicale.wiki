@@ -34,7 +34,7 @@ TODO: add Ubuntu LTS
 
 | **Linux LTS** | **EOSL** | **Python Version<br>"base"** | **Python Version<br>required for Radicale** |
 |-|-|-|-|
-| Enterprise Linux 8 | 2029-05 | 3.6 (RP) | 3.8 (RA)<br>Uplift to 3.9 planned |
+| Enterprise Linux 8 | 2029-05 | 3.6 (RP) | 3.8 (RA) (< 3.2.0)<br>3.9 (>= 3.2.0) |
 | Enterprise Linux 9 | 2032-05 | 3.9 (RP) | 3.9 (RP) |
 
 (RP) https://access.redhat.com/solutions/6879401
