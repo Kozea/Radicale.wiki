@@ -5,7 +5,8 @@
 Since 3.0.0 a special command exists to verify the storage of the collections:
 
 ```
-## as user "radicale" (or the user which "owns" the storage), optional add for watching the progress: --logging-level debug
+## as user "radicale" (or the user which "owns" the storage)
+# add optional for watching the progress: --logging-level debug
 /usr/bin/radicale --verify-storage
 ```
 
