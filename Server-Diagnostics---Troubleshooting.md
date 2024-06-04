@@ -27,7 +27,7 @@ Solution: check for any folder in <NAME> which itself is a collection and move i
 
 # Verification of start
 
-## started by systemd
+## Started by systemd
 
 - terminal#1 / watch logs: `journalctl -f -u radicale`
 - terminal#2 / start "radicale" service: `systemctl start radicale`
