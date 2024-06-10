@@ -35,7 +35,7 @@ cat ./feiertagebayern/.Radicale.props | jq
 Request/Response example:
 
 ```
-curl -s --request PROPFIND -u USER1:USERPASS1 http://localhost:5232/test/feiertagebayern | xmllint --format -
+curl -s --request PROPFIND -u USER1:USERPASS1 http://localhost:5232/USER1/feiertagebayern | xmllint --format -
 <?xml version="1.0" encoding="utf-8"?>
 <multistatus xmlns="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav" xmlns:CS="http://calendarserver.org/ns/" xmlns:ICAL="http://apple.com/ns/ical/">
   <response>
