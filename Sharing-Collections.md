@@ -175,4 +175,4 @@ Access to the requested resource forbidden.
 URL for publishing e.g. via WebCAL in case client is supporting redirect response:
 
 * yes: `https://FQDN/publicevents1.ics`
-* no: `https://FQDN/radicale/ANON1/publicevents1.ics`
+* no: `https://FQDN/radicale/ANON1/publicevents1/`
