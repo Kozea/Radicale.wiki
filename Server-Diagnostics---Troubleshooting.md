@@ -20,7 +20,7 @@ It should not report any errors, otherwise particular VCF or ICS files have to b
 Upload reported file to https://icalendar.org/validator.html and run validation.
 
 * Result: external validator reports also an error -> fix manually or delete file
-* Result: external validator reports OK -> continue here: https://github.com/Kozea/Radicale/wiki/Reporting-Issues
+* Result: external validator reports OK -> continue here: [Reporting-Issues](Reporting-Issues)
 
 ## Storage verification reports: "Invalid collection '$NAME': '$TYPE' must not have child collections
 
@@ -59,6 +59,8 @@ tcp6       0      0 ::1:5232                :::*                    LISTEN      
 ```
 
 # Connection tests
+
+Direct connection tests, for tests via reverse proxy see [Reverse-Proxy-Diagnostics-Troubleshooting](Reverse-Proxy-Diagnostics-Troubleshooting)
 
 ## Connection test to internal web server (if enabled)
 
