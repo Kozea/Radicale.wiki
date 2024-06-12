@@ -175,3 +175,13 @@ Content-Length: 8091
 Connection: keep-alive
 Last-Modified: Wed, 13 Mar 2024 05:36:47 GMT
 ```
+
+# Packet Capture
+
+## using ngrep
+
+One can use `ngrep` to watch traffic between reverse proxy and "radicale" (example) - but only senseful if this connection has no encryption active.
+
+```
+ngrep -d lo port 5232
+```
