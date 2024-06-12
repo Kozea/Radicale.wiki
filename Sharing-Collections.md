@@ -92,7 +92,7 @@ permissions: r
 ```
 [anon]
 user: ANON1
-collection: {user}(/.*)?
+collection: {user}(/.*)?$
 permissions: i
 ```
 
