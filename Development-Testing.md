@@ -27,6 +27,7 @@ flake8
 
 ### Complete test suite
 
+Note: in case of strange errors add option `-r` for recreation of environment
 ```
 tox
 ```
