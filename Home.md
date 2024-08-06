@@ -27,6 +27,7 @@ TODO: add more
 
 See also
 - https://devguide.python.org/versions/
+- poll which version is used: https://github.com/Kozea/Radicale/discussions/1408
 
 #### Linux LTS Support
 
