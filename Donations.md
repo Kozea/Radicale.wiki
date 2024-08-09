@@ -1,0 +1,26 @@
+See also
+* https://github.com/Kozea/Radicale/discussions/1551
+
+# Donation to project
+
+As of 2024-08 there are no costs to cover by donations
+
+# Donation to individuals
+
+One can spread donations over individual developers / maintainers / contributors:
+
+* https://github.com/Kozea/Radicale/graphs/contributors
+
+Ask selected individuals about destination of donation
+
+# Donation to dependencies
+
+_radicale_ strongly depend on _vobject_, this and other external required modules can be found here:
+
+* https://github.com/Kozea/Radicale/wiki#external-modules
+
+# Donation to Open Source Card/CalDAV clients
+
+Supported clients are mentioned here:
+
+* https://radicale.org/master.html#supported-clients
