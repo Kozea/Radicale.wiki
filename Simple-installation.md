@@ -34,7 +34,7 @@ sudo -H python3 -m pip install --upgrade radicale
 ### Launch Radicale in foreground in debug mode to check for any issues
 
 ```
-##### logline shoul be shown (EXAMPLE)
+##### logline should be shown (EXAMPLE)
 sudo -H python3 -m radicale -D --config "" --storage-filesystem-folder=~/.var/lib/radicale/collections
 ...
 [2024-03-22 06:17:00 +0100] [1727] [INFO] Listening on '127.0.0.1:5232'
