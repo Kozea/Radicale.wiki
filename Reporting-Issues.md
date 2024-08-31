@@ -2,7 +2,9 @@ Before reporting a new issue, please:
 
 ## Item related issue
 
-* Validate item with https://icalendar.org/validator.html
+* Validate item with
+  * ICS: https://icalendar.org/validator.html
+  * VCF: no online validator known so far, but see https://github.com/EBIvariation/vcf-validator for an offline validator
   * If unsucessful, check what kind of software has generated the item and check for update/issues here
 * Check whether it can be reproduced with latest server software
 * Check for any open/closed items in
