@@ -7,7 +7,7 @@ After installing the python ldap module you have to enable and confiugre it in t
 Following parameter are available. No default values are provided that means you have to set all parameters:
 
 * `type = ldap` 
-* `ldap_uri` The URI to the LDAP-server. [ldap|ldaps]://<host>[:port]
+* `ldap_uri` The URI to the LDAP-server. [ldap|ldaps]://hostname|ip[:port]
 * `ldap_base` The base DN from where the users must be searched for.
 * `ldap_reader_dn` The DN of the LDAP account with read rights to the subtree from ldap_base
 * `ldap_secret` The password of the ldap_reader_dn
