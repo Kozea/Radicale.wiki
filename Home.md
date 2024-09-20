@@ -60,6 +60,7 @@ TODO: add Ubuntu LTS
 
 # Server configuration
 
+- [[LDAP authentication]]
 - [[Sharing Calendars]]
 
 # Clients configuration
