@@ -33,6 +33,15 @@ git clean -fdx
 flake8
 ```
 
+### Particular defined test
+
+Option -k <pattern> can be used to select specific sub-tests
+
+Example:
+```
+pytest radicale/tests/test_base.py [-k test_overwrite_collection]
+```
+
 ### Complete test suite
 
 Note: in case of strange errors add option `-r` for recreation of environment
