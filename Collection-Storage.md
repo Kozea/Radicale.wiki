@@ -45,6 +45,8 @@ Property file of collection
 
 Example using `jq` for pretty-print
 
+#### Example of a calendar collection
+
 ```
 jq . .Radicale.props 
 {
@@ -54,6 +56,20 @@ jq . .Radicale.props
   "ICAL:calendar-color": "#ffc000ff",
   "tag": "VCALENDAR"
 }
+```
+
+#### Example of a addressbook collection
+
+``` 
+jq .  .Radicale.props 
+{
+  "CR:addressbook-description": "AddressBook",
+  "D:displayname": "AddressBook",
+  "{http://inf-it.com/ns/ab/}addressbook-color": "#758857ff",
+  "tag": "VADDRESSBOOK",
+}
+
+
 ```
 
 ### Directory: .Radicale.cache
