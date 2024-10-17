@@ -23,4 +23,11 @@ Before reporting a new issue, please:
   * Server configuration issue
   * Server filesystem permission issue
 
+## Client related issue
+* Check whether it can be reproduced with latest server software
+* Check for any open/closed items in
+  * https://github.com/Kozea/Radicale/issues
+  * https://github.com/Kozea/Radicale/discussions
+* Open ticket towards client, if interesting for others, reference it in a new ticket in https://github.com/Kozea/Radicale/discussions
+
  
