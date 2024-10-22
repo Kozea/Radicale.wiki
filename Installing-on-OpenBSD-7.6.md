@@ -64,7 +64,7 @@ rc_cmd $1
 `# rcctl start radicale3`
 
 # Logging
-Radicale Logs can be found in `/var/log/daemon`. You can configure [syslogd(8)](https://man.openbsd.org/syslogd) to place the logs into their own log file, e.g. by following these additional steps:
+Radicale logs can be found in `/var/log/daemon`. You can configure [syslogd(8)](https://man.openbsd.org/syslogd) to place the logs into their own log file, e.g. by following these additional steps:
 
 12. Add the following to the top of `/etc/syslogd.conf`:
 ```
