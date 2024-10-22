@@ -59,6 +59,7 @@ TODO: add Ubuntu LTS
 
 - [[Simple installation]].
 - [[Production-ready installation]].
+- [[Installing on OpenBSD 7.6]]
 
 # Server configuration
 
