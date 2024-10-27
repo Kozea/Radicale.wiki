@@ -3,7 +3,7 @@
 
 ## Limitations:
 * These instructions only cover the [OpenBSD](https://openbsd.org) specific issues of installing Radicale itself. You may also want to set up TLS and/or a reverse proxy, authentication, etc. Please refer to the Radicale documentation, such as [https://radicale.org/v3.html](https://radicale.org/v3.html) or other parts of [this wiki](https://github.com/Kozea/Radicale/wiki), for these aspects of setting up the service.
-* At the time of writing Radicale 3.3.0 was the latest version. Other versions are untested.
+* At the time of writing [Radicale 3.3.0](https://github.com/Kozea/Radicale/releases/tag/v3.3.0) was the latest version. Other versions are untested.
 * Use at your own risk.
 
 # Prerequisites
