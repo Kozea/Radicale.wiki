@@ -1,5 +1,6 @@
 See also
 * https://radicale.org/v3.html#reverse-proxy
+* https://github.com/Kozea/Radicale/issues/1611#issuecomment-2452978640 (example)
 
 # Authentication
 
