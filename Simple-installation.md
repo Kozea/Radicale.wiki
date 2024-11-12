@@ -360,6 +360,8 @@ ProtectKernelModules=true
 ProtectControlGroups=true
 NoNewPrivileges=true
 ReadWritePaths=/var/lib/radicale/collections
+# from https://github.com/Kozea/Radicale/issues/1614
+StateDirectory=radicale
 
 [Install]
 WantedBy=multi-user.target
