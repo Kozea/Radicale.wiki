@@ -1,3 +1,6 @@
+See also
+* https://radicale.org/v3.html#reverse-proxy
+
 # Authentication
 
 ## Stripping domain name from authenticated user
