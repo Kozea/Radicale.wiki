@@ -220,13 +220,8 @@ See also
 
 ```
 		RequestHeader    set X-Forwarded-Port "%{SERVER_PORT}s"
-		RequestHeader    unset X-Forwarded-Proto
-		<If "%{HTTPS} =~ /on/">
-			RequestHeader    set X-Forwarded-Proto "https"
-		</If>
+		RequestHeader    set X-Forwarded-Proto expr=%{REQUEST_SCHEME}
 ```
-
-
 
 ## nginx
 * See also https://github.com/Kozea/Radicale/blob/master/contrib/nginx/radicale.conf
@@ -234,4 +229,5 @@ See also
 ```
     proxy_set_header  X-Forwarded-Host $host;
     proxy_set_header  X-Forwarded-Port $server_port;
+    proxy_set_header  X-Forwarded-Proto $scheme;
 ```
