@@ -250,7 +250,7 @@ In case connection from reverse proxy towards _Radicale_ is not working or flapp
 * SELinux configuration above
 * Listen socket of _Radicale_ matches ProxyPass host configuration
 
-| **System** | **ProxyPass** | **Radicale server/host** | **Expected Result** |
+| **System** | **ProxyPass<br>host** | **Radicale<br>[server] hosts=** | **Expected Result** |
 | -- | -- | -- | -- |
 | IPv4-only | 127.0.0.1 | 127.0.0.1 | ok |
 | IPv4-only | localhost | 127.0.0.1 | ok |
