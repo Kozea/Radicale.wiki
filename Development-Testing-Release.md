@@ -101,6 +101,10 @@ Note: in case something needs to be corrected, create a new tag `v$VERSION-SEQ` 
 
 After RPMs are successfully built, mark it as latest release
 
+### Rebase major version
+
+* Rebase major version branch (currently "v3") with "master"
+
 ## Turn back master to devel
 
 | File | Action |
