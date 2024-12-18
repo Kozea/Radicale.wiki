@@ -13,7 +13,7 @@ This page should explain how to set up a small installation for personal use, wi
 
 # Setup and Verify Test CalDAV Server on Localhost:5232
 
-> This is a small installation on Ubuntu Desktop. All credit to [Radicale Documentation](https://radicale.org/documentation/)
+> This is a small installation on Ubuntu Desktop. All credit to [Radicale Documentation](https://radicale.org/)
 
 ## Install and Run Radicale
 
