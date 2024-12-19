@@ -4,7 +4,10 @@ Several hints are available for tuning the performance
 
 # Filesystem
 
-Recommendations: TODO
+Recommendations
+* journalling file system like `ext4` or `xfs`
+* in case of activation of `use_mtime_and_size_for_item_cache` a filesystem supporting mtime with ns granularity, e.g. `xfs`
+* active-passive setup can use GlusterFS or NFS share, use of `use_mtime_and_size_for_item_cache` can be considered to keep the cache on a local node
 
 # Radicale configuration
 
