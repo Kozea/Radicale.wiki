@@ -109,6 +109,7 @@ After RPMs are successfully built, mark it as latest release
 
 | File | Action |
 |-|-|
+| CHANGELOG.md | add new section with `$VERSIONnext.dev` |
 | setup.py.legacy | replace `$VERSION` with `$VERSIONnext.dev` |
 | pyproject.toml | replace `$VERSION` with `$VERSIONnext.dev` |
 
