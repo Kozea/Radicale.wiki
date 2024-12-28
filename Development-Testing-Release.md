@@ -117,3 +117,9 @@ Commit changes
 ```
 git commit -a 
 ```
+
+Push
+
+```
+git push
+```
