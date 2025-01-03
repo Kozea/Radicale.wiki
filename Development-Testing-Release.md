@@ -33,7 +33,15 @@ git clean -fdx
 flake8
 ```
 
-### Particular defined test
+### Run tests
+
+#### All defined tests
+
+```
+pytest
+```
+
+#### Particular defined test
 
 Option -k <pattern> can be used to select specific sub-tests
 
