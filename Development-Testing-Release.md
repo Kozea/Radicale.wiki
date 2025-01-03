@@ -12,6 +12,9 @@
 
 ```bash
 dnf install python3-pytest python-tox python-typeguard python-flake8
+
+## EL8:
+dnf install python3-pytest python3-tox python3-typeguard python3-flake8
 ```
 (TODO: other OS/distributions)
 
