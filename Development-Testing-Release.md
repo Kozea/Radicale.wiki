@@ -79,19 +79,19 @@ tox
 
 Commit changes
 
-```
+```bash
 git commit -a 
 ```
 
 Create release tag
 
-```
+```bash
 git tag v$VERSION
 ```
 
 Push
 
-```
+```bash
 git push
 git push --tags
 ```
@@ -113,6 +113,13 @@ After RPMs are successfully built, mark it as latest release
 
 * Rebase major version branch (currently "v3") with "master"
 
+```bash
+git checkout v3
+git rebase master
+git push
+git checkout master
+```
+
 ## Turn back master to devel
 
 | File | Action |
@@ -123,12 +130,12 @@ After RPMs are successfully built, mark it as latest release
 
 Commit changes
 
-```
+```bash
 git commit -a 
 ```
 
 Push
 
-```
+```bash
 git push
 ```
