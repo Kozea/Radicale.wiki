@@ -11,7 +11,7 @@ Install `pipx`
 apt-get install pipx
 ```
 
-### Install 
+### Installation
 
 ```
 # as normal user
@@ -24,4 +24,15 @@ pipx ensurepath
 ```
 # as normal user
 pipx run radicale --logging-level info --storage-filesystem-folder=~/.var/lib/radicale/collections
+```
+
+## Debian 12 "sytemwide"
+
+ATTENTION: as of 2025-01-31 only version 3.1.8 is available
+
+### Installation
+
+```
+# as root user
+apt-get install radicale
 ```
