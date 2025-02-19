@@ -66,7 +66,7 @@ TODO: add Ubuntu LTS
 # Server configuration
 
 - [[Server Diagnostics - Troubleshooting]]
-- [[Performance Tuning]
+- [[Performance Tuning]]
 
 ## Authentication
 
