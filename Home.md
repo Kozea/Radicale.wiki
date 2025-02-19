@@ -65,8 +65,22 @@ TODO: add Ubuntu LTS
 
 # Server configuration
 
+- [[Server Diagnostics - Troubleshooting]]
+- [[Performance Tuning]
+
+## Authentication
+
 - [[LDAP authentication]]
+
+## Storage
+
+- [[Collection Storage]]
 - [[Sharing Collections]]
+
+## Reverse Proxy
+
+- [[Reverse Proxy Hints]]
+- [[Reverse Proxy Diagnostics Troubleshooting]]
 
 # Clients configuration
 
