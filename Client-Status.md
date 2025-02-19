@@ -4,5 +4,7 @@
 
 | Client | Autodetect Addressbooks | Autodetect Calendars |
 |-|-|-|
-| Thunderbird | no (128.2.0) | yes (128.2.0) |
+| Thunderbird | no (tested on 128.x) <br> yes (>= 137.x) (a) | yes (at least 128.x) |
 | DavX | yes | yes |
+
+(a) https://github.com/Kozea/Radicale/discussions/1581
