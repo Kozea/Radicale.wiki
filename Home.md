@@ -16,8 +16,6 @@
 
 ## Radicale Major Version 3
 
-TODO: add more
-
 ### Tested Python Versions
 
 | **Python Version** |**3.5**|**3.6**|**3.7**|**3.8**|**3.9**|**3.10**|**3.11**|**3.12**|**3.13**|**3.14**|
