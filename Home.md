@@ -81,16 +81,6 @@ TODO: add Ubuntu LTS
 - [[Reverse Proxy Hints]]
 - [[Reverse Proxy Diagnostics Troubleshooting]]
 
-# Clients configuration
+# Clients
 
-## Calendars
-
-- [[Lightning for Thunderbird]].
-- [[MacOS Calendars]].
-- …
-
-## Contacts
-
-- [[CardBook for Thunderbird]].
-- [[MacOS Contacts]].
-- …
+- [[Client Status]]
