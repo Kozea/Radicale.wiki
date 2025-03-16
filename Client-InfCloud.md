@@ -42,6 +42,22 @@ unzip -d /usr/lib/python3.9/site-packages/radicale/web/internal_data/ /tmp/InfCl
 # Extract into public accessible web server directory
 unzip -d /var/www/html/ /tmp/InfCloud_0.13.1.zip
 ```
+## Cleanup (common)
+
+Following files can be removed
+
+```
+infcloud/.htaccess
+infcloud/readme.txt
+infcloud/changelog.txt
+infcloud/changelog_carddavmate.txt
+infcloud/changelog_caldavzap.txt
+infcloud/auth/
+infcloud/misc/
+
+# Bundled in addition
+infcloud/cache_update.sh
+```
 
 # Configuration InfCloud
 
