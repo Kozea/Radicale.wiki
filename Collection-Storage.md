@@ -119,7 +119,7 @@ This can be used storing item cache local on the system while the items, sync-to
 |-|-|-|-|
 | Local | possible | possible | possible |
 | Remote, single instance | optional<sup>(1)</sup> | optional<sup>(1)</sup> | optional<sup>(1)</sup> |
-| Semi-Local, shared, active-passive cluster | possible<sup>(1)</sup> | avoid<sup>(2)</sup> | avoid<sup>(2)</sup> |
+| Semi-Local or shared, cluster | possible<sup>(1)</sup> | avoid<sup>(2)</sup> | avoid<sup>(2)</sup> |
 
 <sup>(1)</sup> can decrease response time
 
