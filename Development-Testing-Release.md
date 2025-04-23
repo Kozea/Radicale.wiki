@@ -123,7 +123,7 @@ After RPMs are successfully built, mark it as latest release
 
 ```bash
 git checkout v3
-git rebase master
+git rebase v$VERSION
 git push
 git checkout master
 ```
