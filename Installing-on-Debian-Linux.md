@@ -26,7 +26,7 @@ pipx ensurepath
 pipx run radicale --logging-level info --storage-filesystem-folder=~/.var/lib/radicale/collections
 ```
 
-## Debian 12 "sytemwide"
+## Debian 12 "systemwide"
 
 See also
 * https://packages.debian.org/radicale
