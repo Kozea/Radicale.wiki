@@ -1,8 +1,4 @@
-**PART OF THE CONTENT IS STILL OUTDATED - MAJOR REVIEW IN PROGRESS**
-
-(info) contributions are very welcome!
-
-***
+**(info) contributions are very welcome!**
 
 # Radicale Major Versions
 
