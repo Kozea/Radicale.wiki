@@ -54,6 +54,7 @@ TODO: add Ubuntu LTS
 - [[Production-ready installation]].
 - [[Installing on OpenBSD 7.6]]
 - [[Installing on Debian Linux]]
+- [[Installing on Docker]]
 
 # Server configuration
 
