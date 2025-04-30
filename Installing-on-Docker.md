@@ -47,7 +47,7 @@ If you wish to build the image locally as part of your docker-compose configurat
 version: "2.1"
 services:
   radicale:
-    build: github.com/Kozea/Radicale#v3.5.2
+    build: "https://github.com/Kozea/Radicale.git#v3.5.2"
     user: root
     ports:
       - "5232:5232"
