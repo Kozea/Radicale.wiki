@@ -52,7 +52,7 @@ TODO: add Ubuntu LTS
 
 - [[Simple installation]].
 - [[Production-ready installation]].
-- [[Installing on OpenBSD 7.6]]
+- [[Installing on OpenBSD]]
 - [[Installing on Debian Linux]]
 - [[Installing on Docker]]
 
