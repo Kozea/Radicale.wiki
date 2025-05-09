@@ -62,7 +62,8 @@ Example for Windows OS:
 
 ```cmd
 netstat -na | find ":5232 "
-...
+TCP 127.0.0.1:5232 127.0.0.1:0 LISTENING
+TCP [::1]:5232     [::1]:0     LISTENING
 ```
 
 # Connection tests (plain-text)
