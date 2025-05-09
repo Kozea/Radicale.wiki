@@ -58,6 +58,13 @@ tcp        0      0 127.0.0.1:5232          0.0.0.0:*               LISTEN      
 tcp6       0      0 ::1:5232                :::*                    LISTEN      4117/python3       
 ```
 
+Example for Windows OS:
+
+```cmd
+netstat -na | find ":5232 "
+...
+```
+
 # Connection tests (plain-text)
 
 Direct connection tests, for tests via reverse proxy see [Reverse-Proxy-Diagnostics-Troubleshooting](Reverse-Proxy-Diagnostics-Troubleshooting)
