@@ -28,14 +28,16 @@ TODO: add Ubuntu LTS
 
 | **Linux LTS** | **EOSL** | **Python Version<br>"base" (RP)** | **Python Version<br>"stream" (RA)** |
 |-|-|-|-|
-| Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11<br>3.11 -> 2026-05<br>3.12 -> 2029-05 (LTS)<br> |
-| Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) | 3.11 -> 2026-05<br>3.12 -> 2027-04 |
+| Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (*)<br>3.11 -> 2026-05<br>3.12 -> 2029-05 (LTS)<br> |
+| Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05<br>3.12 -> 2027-04 |
 
 (RP) https://access.redhat.com/solutions/6879401 (requires a valid subscription to access)
 
 (RA) https://access.redhat.com/support/policy/updates/rhel-app-streams-life-cycle
 
 (LTS) Long-Term-Support by Red Hat
+
+(*) Currently selected for EPEL builds
 
 ### External Modules
 
