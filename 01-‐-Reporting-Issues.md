@@ -8,13 +8,13 @@ Before reporting a new issue, please:
     * https://github.com/EBIvariation/vcf-validator
     * https://gitlab.com/engmark/vcard/
   * If unsucessful, check what kind of software has generated the item and check for update/issues here
-* Check whether it can be reproduced with latest server software
+* **Check whether it can be reproduced with latest server software**
 * Check for any open/closed items in
   * https://github.com/Kozea/Radicale/issues
   * https://github.com/Kozea/Radicale/discussions
 
 ## Server related issue
-* Check whether it can be reproduced with latest version of server software
+* **Check whether it can be reproduced with latest version of server software**
 * Check for any open/closed items in
   * https://github.com/Kozea/Radicale/issues
   * https://github.com/Kozea/Radicale/discussions
@@ -24,7 +24,7 @@ Before reporting a new issue, please:
   * Server filesystem permission issue
 
 ## Client related issue
-* Check whether it can be reproduced with latest version of client software
+* **Check whether it can be reproduced with latest version of client software**
 * Check for any open/closed items in
   * https://github.com/Kozea/Radicale/issues
   * https://github.com/Kozea/Radicale/discussions
