@@ -3,7 +3,7 @@
 # Calls by clients
 
 | Request | Condition | Return Code |
-|+|+|
+|-|-|-|
 | PUT | new item | 201 Created |
 | PUT | updating existing item | 204 No Cotent |
 | GET | (download item or folder) | 200 |
