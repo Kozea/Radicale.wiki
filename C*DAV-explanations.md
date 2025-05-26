@@ -13,7 +13,7 @@
 
 # Statistics
 
-Example of a _logwatch_ output of a normal day on a personal server serving 7 users, amount strongly depends on configured intervals.
+Example of a _logwatch_ output of a normal day on a personal server serving 7 users, counter values strongly depends on configured intervals on each client.
 
 ```
 **Request counters (D=<depth>)**
