@@ -9,3 +9,5 @@
 | internal web pages | [@MatthewHana](https://github.com/MatthewHana) |
 | authentication/ldap | [@petervarkoly](https://github.com/petervarkoly) [@marschap](https://github.com/marschap) |
 | authentication/dovecot | [@sysnux](https://github.com/sysnux) |
+| hook/rabbotmq | [@freakmaxi](https://github.com/freakmaxi) |
+| hook/email | [@nwithan8](https://github.com/nwithan8) |
