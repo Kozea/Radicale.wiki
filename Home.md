@@ -8,6 +8,10 @@
 | 2 | expired | 2017-05 -> 2020-05 (2.1.12) | https://radicale.org/v2.html |
 | 1 | expired | 2016-02 -> 2020-05 (1.1.7) | https://radicale.org/v1.html |
 
+## Upgrade instructions
+- 1->2: https://radicale.org/v2.html#migration-from-1xx-to-2xx
+- 2->3: https://github.com/Kozea/Radicale/blob/3.0.0/NEWS.md#upgrade-checklist
+
 # Radicale Requirements
 
 ## Radicale Major Version 3
