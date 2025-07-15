@@ -6,7 +6,7 @@
 | Request | Condition | Return Code |
 |-|-|-|
 | PUT | new item | 201 Created |
-| PUT | updating existing item | 204 No Cotent |
+| PUT | updating existing item | 204 No Content |
 | GET | (download item or folder) | 200 |
 | REPORT | (query for items) | 207 Multi-Status |
 | PROPFIND | (find property of items) | 207 Multi-Status |
