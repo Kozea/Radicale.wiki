@@ -55,7 +55,14 @@ Option -k <pattern> can be used to select specific sub-tests
 
 Example:
 ```
-pytest radicale/tests/test_base.py [-k test_overwrite_collection]
+pytest radicale/tests/test_base.py -k test_overwrite_collection
+```
+
+#### Verbose logging
+
+Example:
+```
+pytest -v --log-cli-level=DEBUG radicale/tests/test_base.py -k test_overwrite_collection
 ```
 
 ### Complete test suite
