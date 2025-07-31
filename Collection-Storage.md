@@ -67,7 +67,7 @@ jq .  .Radicale.props
   "CR:addressbook-description": "AddressBook",
   "D:displayname": "AddressBook",
   "{http://inf-it.com/ns/ab/}addressbook-color": "#758857ff",
-  "tag": "VADDRESSBOOK",
+  "tag": "VADDRESSBOOK"
 }
 
 
