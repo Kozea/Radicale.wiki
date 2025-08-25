@@ -121,4 +121,4 @@ Note: there are no local items stored, client has to honor the URL given in `<CS
 
 |**Name**|**support since**|
 |-|-|
-| DAVx5 | ? |
+| DAVx5 (requires ICSx5) | ? |
