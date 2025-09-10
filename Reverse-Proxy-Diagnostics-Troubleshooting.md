@@ -276,3 +276,13 @@ In case connection from reverse proxy towards _Radicale_ is not working or flapp
 | IPv4+IPv6 | localhost | 127.0.0.1 | flapping |
 | IPv4+IPv6 | 127.0.0.1 | localhost | ok |
 | IPv4+IPv6 | localhost | localhost | ok |
+
+# HTTP 100 "Continue" causing issues
+
+Extend Apache ProxyPass configuration with
+
+```
+		<IfVersion >= 2.4.40>
+		Proxy100Continue Off
+		</IfVersion>
+```
