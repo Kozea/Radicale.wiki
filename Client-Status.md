@@ -9,5 +9,7 @@
 | DAVx<sup>5</sup> | App | yes | yes |
 | [InfCloud](../wiki/Client-InfCloud) | WebUI | yes | yes |
 | [pimsync](../wiki/Client-pimsync) | CLI | yes | yes |
+| Calendar on macOS | Program | N/A | yes |
+| Contacts on macOS | Program | yes | no |
 
 (a) https://github.com/Kozea/Radicale/discussions/1581
