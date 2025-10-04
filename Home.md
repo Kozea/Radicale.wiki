@@ -32,7 +32,7 @@ TODO: add Ubuntu LTS
 
 | **Linux LTS** | **EOSL** | **Python Version<br>"base" (RP)** | **Python Version<br>"stream" (RA)** |
 |-|-|-|-|
-| Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (*)<br>3.11 -> 2026-05<br>3.12 -> 2029-05 (LTS)<br> |
+| Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11<br>3.11 -> 2026-05<br>3.12 -> 2029-05 (LTS) (*8)<br> |
 | Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05<br>3.12 -> 2027-04 |
 | Enterprise Linux 10 | 2032-05 | 3.12 -> 2035-05 (LTS) (*) | |
 
@@ -42,7 +42,9 @@ TODO: add Ubuntu LTS
 
 (LTS) Long-Term-Support by Red Hat
 
-(*) Currently selected for EPEL builds
+(*) Currently used for EPEL builds
+
+(8) Selected for EPEL builds since 3.5.7-3
 
 ### External Modules
 
