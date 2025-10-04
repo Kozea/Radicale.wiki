@@ -70,7 +70,7 @@ pytest -v --log-cli-level=DEBUG radicale/tests/test_base.py -k test_overwrite_co
 Note: in case of strange errors add option `-r` for recreation of environment
 
 ```bash
-tox
+tox -c pyproject.toml
 ```
 
 (more coming next)
