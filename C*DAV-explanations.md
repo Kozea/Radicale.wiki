@@ -1,6 +1,6 @@
 (i) work in progress, for more see related RFCs
-* [https://www.rfc-editor.org/rfc/rfc4791](https://www.rfc-editor.org/rfc/rfc4791)
-* [https://www.rfc-editor.org/rfc/rfc6352](https://www.rfc-editor.org/rfc/rfc6352)
+* [RFC4791: Calendaring Extensions to WebDAV (CalDAV)](https://www.rfc-editor.org/rfc/rfc4791)
+* [RFC6352: CardDAV: vCard Extensions to Web Distributed Authoring and Versioning (WebDAV)](https://www.rfc-editor.org/rfc/rfc6352)
 
 # Calls by clients
 
