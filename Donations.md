@@ -10,6 +10,7 @@ As of 2024-08 there are no costs to cover by donations
 One can spread donations over individual developers / maintainers / contributors:
 
 * https://github.com/Kozea/Radicale/graphs/contributors
+* https://github.com/Kozea/Radicale/wiki/Current-Maintainers-Contributors
 
 Ask selected individuals about destination of donation
 
