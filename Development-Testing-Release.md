@@ -95,7 +95,7 @@ tox -c pyproject.toml
 Commit changes
 
 ```bash
-git commit -a 
+git commit -a -m "Release $VERSION"
 ```
 
 Create release tag
