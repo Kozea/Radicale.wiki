@@ -264,8 +264,8 @@ Note: `X-Forwarded-Host` is added by default
 * See also https://github.com/Kozea/Radicale/blob/master/contrib/caddy/radicale.caddyfile
 
 ```
-    header_up Host $host
-    header_up X-Forwarded-Port $port
+    header_up Host HOST
+    header_up X-Forwarded-Port PORT
 ```
 
 # Connection not working or flapping
