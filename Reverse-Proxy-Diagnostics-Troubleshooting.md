@@ -260,6 +260,14 @@ Note: `X-Forwarded-Host` is added by default
     proxy_set_header  X-Forwarded-Proto $scheme;
 ```
 
+## caddy
+* See also https://github.com/Kozea/Radicale/blob/master/contrib/caddy/radicale.caddyfile
+
+```
+    header_up Host $host
+    header_up X-Forwarded-Port $port
+```
+
 # Connection not working or flapping
 
 In case connection from reverse proxy towards _Radicale_ is not working or flapping check
