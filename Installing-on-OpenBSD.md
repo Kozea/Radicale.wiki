@@ -1,7 +1,7 @@
 # Introduction
-[OpenBSD 7.6](https://openbsd.org/76.html) has ports for Radicale 1.x and 2.x but not for 3.x. Given the recent fairly active development of Radicale a port for Radicale 3.x would become outdated rapidly. As an alternative here are step-by-step instructions for installing Radicale 3.x on [OpenBSD 7.6](https://openbsd.org/76.html).
+[OpenBSD 7.6](https://openbsd.org/76.html)-[OpenBSD 7.8](https://openbsd.org/78.html) have ports for Radicale 1.x and 2.x but not for 3.x. Given the recent fairly active development of Radicale a port for Radicale 3.x would become outdated rapidly. As an alternative here are step-by-step instructions for installing Radicale 3.x on [OpenBSD 7.6](https://openbsd.org/76.html).
 
-Update: Also works on [OpenBSD 7.7](https://openbsd.org/77.html)
+Update: Also works on [OpenBSD 7.7](https://openbsd.org/77.html) and [OpenBSD 7.8](https://openbsd.org/78.html)
 
 ## Limitations:
 * These instructions only cover the [OpenBSD](https://openbsd.org) specific issues of installing Radicale itself. You may also want to set up TLS and/or a reverse proxy, authentication, etc. Please refer to the Radicale documentation, such as [https://radicale.org/v3.html](https://radicale.org/v3.html) or other parts of [this wiki](https://github.com/Kozea/Radicale/wiki), for these aspects of setting up the service.
@@ -10,7 +10,7 @@ Update: Also works on [OpenBSD 7.7](https://openbsd.org/77.html)
 
 # Prerequisites
 
-* A fresh installation of [OpenBSD 7.6](https://openbsd.org/76.html) or [OpenBSD 7.7](https://openbsd.org/77.html) is assumed.
+* A fresh installation of [OpenBSD 7.6](https://openbsd.org/76.html), [OpenBSD 7.7](https://openbsd.org/77.html) or [OpenBSD 7.8](https://openbsd.org/78.html) is assumed.
 * The [OpenBSD](https://openbsd.org) host needs to be able to access the Internet to install ports and to access the [pip](https://pypi.org/project/pip/) repository.
 * Sufficient disk space to install [Python](https://python.org), the [virtual Python environment](https://docs.python.org/3/library/venv.html) and Radicale is assumed. (The needed space is not excessive, so in most cases this will be a non-issue.)
 * You will need access as `root`, either directly or by using [doas(1)](https://man.openbsd.org/doas) on the host. These instructions assume direct `root` access as indicated by the `#` prompt. A `$` prompt indicates that no `root` access is required for the command.
@@ -83,6 +83,15 @@ daemon.info						/var/log/radicale
 `/var/log/radicale			644  7     250  *     Z`
 
 Note: The [OpenBSD](https://openbsd.org) [syslog(3)](https://man.openbsd.org/syslog.3) mechanism mangles UTF-8 characters outside the 7-bit ASCII range. It is unknown whether that would be an issue for Radicale?
+
+## Notes for using `[auth]` `htpasswd` on OpenBSD
+
+`[auth]` `type = htpasswd` requires [Python](https://python.org) [bcrypt](https://pypi.org/project/bcrypt/) to be installed which in turn requires [Rust](https://www.rust-lang.org/) to be installed. So if you want to use this authentication method, you need to:
+
+16. Install [Rust](https://www.rust-lang.org/):\
+`# pkg_add rust`
+17. Install [bcrypt](https://pypi.org/project/bcrypt/) in the [virtual Python environment](https://docs.python.org/3/library/venv.html):\
+`# /usr/local/lib/radicale/bin/pip install bcrypt`
 
 # Managing the service
 FYI only (this is general [OpenBSD](https://openbsd.org) knowledge, not specific to Radicale). See [rcctl(8)](https://man.openbsd.org/rcctl) for details.
