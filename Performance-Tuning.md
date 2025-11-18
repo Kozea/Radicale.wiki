@@ -2,6 +2,14 @@ Several hints are available for tuning the performance
 
 **WORK-IN-PROGRESS**
 
+# Performance impacts in general
+* huge amount of items to lookup
+* slow CPU
+* less memory for to be used by OS for caching file system access
+* slow disk read access
+* slow disk write access (in case of item cache must be rebuilded)
+* high parallel access e.g. caused by too small sync intervals
+
 # Filesystem
 
 Recommendations
@@ -39,4 +47,4 @@ Background: it changes the cache content verification from SHA256(item) to files
 
 (i) supported since 3.3.2
 
-In case collections are stored on a network filesystem, e.g. NFS or GlusterFS it can make sense to keep the cache on local node.
+In case collections are stored on a network filesystem, e.g. NFS or GlusterFS it can make sense to keep the cache on local node either disk or even shared memory.
