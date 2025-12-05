@@ -10,12 +10,16 @@ A sub-package named "radicale3-logwatch" is avaiable and works out-of-the-box af
 
 ## Server Statistics using logwatch in a manual way
 
-Preconditions:
-* Perl is installed on a Linux system
-* Logfile is available on a Linux system
-
+Preconditions on a Linux system:
+* Perl is installed
+* Logwatch service file is available
+* Radicale logfile to analyze is available
 ```
-cat /tmp/radicale.log | LOGWATCH_DETAIL_LEVEL=10 perl /usr/share/logwatch/scripts/services/radicale
+## service file is stored in default logwatch directory
+cat radicale.log | LOGWATCH_DETAIL_LEVEL=10 perl /usr/share/logwatch/scripts/services/radicale
+
+## service file used from Radicale repository
+cat radicale.log | LOGWATCH_DETAIL_LEVEL=10 perl contrib/logwatch/radicale
 ```
 
 
