@@ -6,7 +6,7 @@ Since 3.3.3 there is a logwatch example configuration bundled, can be found here
 
 ### Server Statistics using logwatch on Fedora/Enterprise Linux
 
-A sub-package named "radicale3-logwatch" is avaiable and works out-of-the-box after installation
+A sub-package named "radicale3-logwatch" is available and works out-of-the-box after installation
 
 ### Server Statistics using logwatch in a manual way
 
