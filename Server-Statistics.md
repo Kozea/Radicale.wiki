@@ -14,12 +14,20 @@ Preconditions on a Linux system:
 * Perl is installed
 * Logwatch service file is available
 * Radicale logfile to analyze is available
-```
+
+Examples:
+```bash
 ## service file is stored in default logwatch directory
+# source: logfile
 cat radicale.log | LOGWATCH_DETAIL_LEVEL=10 perl /usr/share/logwatch/scripts/services/radicale
+# source: journald since last boot
+journalctl -b 0 -u radicale | LOGWATCH_DETAIL_LEVEL=10 perl /usr/share/logwatch/scripts/services/radicale
 
 ## service file used from Radicale repository
+# source: logfile
 cat radicale.log | LOGWATCH_DETAIL_LEVEL=10 perl contrib/logwatch/radicale
+# source: journald since last boot
+journalctl -b 0 -u radicale | LOGWATCH_DETAIL_LEVEL=10 perl contrib/logwatch/radicale
 ```
 
 ### Example output as of 3.5.9
