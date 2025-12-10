@@ -50,3 +50,31 @@ Background: it changes the cache content verification from SHA256(item) to files
 In case collections are stored on a network filesystem, e.g. NFS or GlusterFS it can make sense to keep the cache on local node either disk or even shared memory. Check following options 
 * `filesystem_cache_folder`
 * `use_cache_subfolder_for_item` 
+
+# Profiling
+
+(i) supported since 3.5.10
+
+## Profiling per request
+
+Enable "per_request" profiling analysis but suppress logging in case duration is below provided limits in second (example: 10)
+
+```config
+profiling = per_request
+profiling_per_request_min_duration = 10
+profiling_per_request_header = True
+profiling_per_request_xml = True
+profiling_top_x_functions = 10
+```
+
+Attention: don't set on production system `profiling_per_request_min_duration` below several seconds!
+
+## Profiling per request method
+
+Run mid-/longterm analysis by enabling "per_request_method" profiling
+
+```config
+profiling = per_request_method
+profiling_per_request_method_interval = 600
+profiling_top_x_functions = 10
+```
