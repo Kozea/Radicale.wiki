@@ -59,6 +59,10 @@ In case collections are stored on a network filesystem, e.g. NFS or GlusterFS it
 
 Enable "per_request" profiling analysis but suppress logging in case duration is below provided limits in second (example: 10)
 
+Displays top X functions.
+
+Logging of header and XML request are also enabled to be able to be replayed for further analysis.
+
 ```config
 profiling = per_request
 profiling_per_request_min_duration = 10
@@ -71,7 +75,9 @@ Attention: don't set on production system `profiling_per_request_min_duration` b
 
 ## Profiling per request method
 
-Run mid-/longterm analysis by enabling "per_request_method" profiling
+Run mid-/longterm analysis by enabling "per_request_method" profiling.
+
+Displays top X functions every 600 seconds per method.
 
 ```config
 profiling = per_request_method
