@@ -13,13 +13,13 @@
         ├─[d] /USER1
         │ ├─[d] /mycalendar1 (Collection)
         │ │ ├─[d] /.Radicale.cache (automatic generated)
-        │ │ ├─[f] .Radicale.props (set: VEVENT)
+        │ │ ├─[f] .Radicale.props (tag: VCALENDAR)
         │ │ ├─[f] schedule1.ics
         │ │ ├...
         │ │ └─[f] scheduleX.ics
         │ ├─[d] /myaddressbook1 (Collection)
         │   ├─[d] /.Radicale.cache (automatic generated)
-        │   ├─[f] .Radicale.props (set: VJOURNAL)
+        │   ├─[f] .Radicale.props (tag: VADDRESSBOOK)
         │   ├─[f] contact1.vcf
         │   ├...
         │   └─[f] contactX.vcf
@@ -48,7 +48,7 @@ Example using `jq` for pretty-print
 
 #### Example of a calendar collection
 
-```
+```bash
 jq . .Radicale.props 
 {
   "C:calendar-description": "Schedules",
@@ -61,8 +61,8 @@ jq . .Radicale.props
 
 #### Example of a addressbook collection
 
-``` 
-jq .  .Radicale.props 
+```bash 
+jq . .Radicale.props 
 {
   "CR:addressbook-description": "AddressBook",
   "D:displayname": "AddressBook",
