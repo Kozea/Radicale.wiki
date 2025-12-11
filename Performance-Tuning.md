@@ -35,11 +35,11 @@ TODO: add recommendations for min/max
 
 ### Caching method of item cache
 
-(i) supported since 3.3.2
+(i) supported since 3.3.2, code optimized since 3.5.10
 
 In case collections with higher amount of items it can be that PROPFIND and REPORT requests are slow and even PUT requests take some time. In this case consider change of caching method enabling `use_mtime_and_size_for_item_cache` replacing SHA256 (cached items will be rebuilded on first touch).
 
-Precondition: file system supports mtime with ns proper (us is potentially also still enough, ms can turn risky)
+Precondition: file system supports mtime with ns resolution (us is potentially also still enough, ms can turn risky)
 
 Background: it changes the cache content verification from SHA256(item) to filesystem metadata lookup mtime(item)+size(item)
 
