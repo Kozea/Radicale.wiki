@@ -1,6 +1,8 @@
-# Current Maintainers/Contributors
+# Maintainers/Contributors
 
-## Common 
+## Current Maintainers
+
+### Common 
 |**Category**|**Maintainers/Contributors**|
 |-|-|
 | global (Kozea) | [@gentooboontoo](https://github.com/gentooboontoo) |
@@ -15,8 +17,14 @@
 | Docker images | [@kalsi-avneet](https://github.com/kalsi-avneet) |
 | RPMs for Fedora/EPEL | [@pbiering](https://github.com/pbiering) |
 
-## Documentation
+### Documentation
 |**Language**|**Maintainers**|
 |-|-|
 | [English](https://github.com/Kozea/Radicale/blob/master/DOCUMENTATION.md) | [@pbiering](https://github.com/pbiering) |
 | [Telugu](https://github.com/Kozea/Radicale/blob/master/docs/DOCUMENTATION.te.md) | [@gowtham1412-p](https://github.com/gowtham1412-p) |
+
+## History
+
+|**Category**|**Maintainers/Contributors**|
+|-|-|
+| main code | 2009-2017: [@liZe](https://github.com/liZe)<br>2017-2024: [@unrud](https://github.com/unrud) <br>2024-current: [@pbiering](https://github.com/pbiering) |
