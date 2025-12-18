@@ -83,8 +83,11 @@ tox -c pyproject.toml
 * CHANGELOG.md is up-to-date
 * No important issues still pending
 * Local repository is up-to-date: `git pull`
+* All issues assigned to related milestone are closed
 
 ## Preparation
+
+### Files
 
 | File | Action |
 |-|-|
@@ -110,6 +113,12 @@ Push
 git push
 git push --tags
 ```
+
+### Milestones
+
+* Update date of current milestone
+* Close current milestone
+* Create new milestone
 
 ## Release
 
