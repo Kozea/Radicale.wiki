@@ -89,6 +89,12 @@ tox -c pyproject.toml
 
 ### Files
 
+Define version
+
+```bash
+VERSION=x.y.z"
+```
+
 | File | Action |
 |-|-|
 | CHANGELOG.md | replace `3.*.dev` with `$VERSION` |
