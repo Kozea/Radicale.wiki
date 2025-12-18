@@ -87,6 +87,12 @@ tox -c pyproject.toml
 
 ## Preparation
 
+### Milestones
+
+* Update date of current milestone
+* Close current milestone
+* Create new milestone
+
 ### Files
 
 Define version
@@ -119,12 +125,6 @@ Push
 git push
 git push --tags
 ```
-
-### Milestones
-
-* Update date of current milestone
-* Close current milestone
-* Create new milestone
 
 ## Release
 
