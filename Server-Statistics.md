@@ -30,114 +30,109 @@ cat radicale.log | LOGWATCH_DETAIL_LEVEL=10 perl contrib/logwatch/radicale
 journalctl -b 0 -u radicale | LOGWATCH_DETAIL_LEVEL=10 perl contrib/logwatch/radicale
 ```
 
-### Example output as of 3.5.9
+### Example output as of 3.5.10
 
 ```
-**Loglevel counters**
-Loglevel           |     cnt | ratio |
---------------------------------------
-INFO               |   12575 |   98% |
-WARNING            |     134 |    1% |
---------------------------------------
-                   |   12709 |  100% |
+ **Loglevel counters**
+ Loglevel           |     cnt | ratio |
+ --------------------------------------
+ CRITICAL           |       5 |    0% |
+ INFO               |    5082 |   98% |
+ WARNING            |      49 |    0% |
+ --------------------------------------
+                    |    5136 |  100% |
+ 
+ **Request counters (D=<depth>)**
+ Request            |     cnt | ratio |
+ --------------------------------------
+ GET                |      98 |    5% |
+ OPTIONS            |       6 |    0% |
+ PROPFIND:D=0       |     837 |   49% |
+ PROPFIND:D=1       |     117 |    6% |
+ PUT                |     112 |    6% |
+ REPORT             |      19 |    1% |
+ REPORT:D=1         |     488 |   29% |
+ --------------------------------------
+                    |    1677 |  100% |
+ 
+ **Response result counters ((D=<depth> R=<result>)**
+ Response           |     cnt | ratio |
+ --------------------------------------
+ GET:R=200          |      98 |    6% |
+ OPTIONS:R=200      |       6 |    0% |
+ PROPFIND:D=0:R=207 |     837 |   51% |
+ PROPFIND:D=1:R=207 |     117 |    7% |
+ PUT:R=201          |       4 |    0% |
+ PUT:R=204          |      10 |    0% |
+ PUT:R=412          |      49 |    3% |
+ REPORT:D=1:R=207   |     488 |   29% |
+ REPORT:R=207       |      19 |    1% |
+ --------------------------------------
+                    |    1628 |  100% |
+ 
+ **Successful login counters**
+ Login               |     cnt | ratio |
+ ---------------------------------------
+ user1               |     345 |   22% |
+ user2               |      62 |    4% |
+ user3               |     221 |   14% |
+ user4               |      56 |    3% |
+ user5               |     225 |   14% |
+ user6               |     623 |   40% |
+ ---------------------------------------
+                     |    1532 |  100% |
+ 
+ **Response timings (counts, seconds) (D=<depth> R=<result> F=<flags>)**
+ *  Flags: ST:sync-token SC:sync-collection GCT:getctag GET:getetag
+ Response                    |     cnt |     min |     max |     avg |
+ ---------------------------------------------------------------------
+ GET:R=200                   |      98 |   0.001 |   0.585 |   0.014 |
+ OPTIONS:R=200               |       6 |   0.020 |   0.040 |   0.028 |
+ PROPFIND:D=0:R=207          |      20 |   0.027 |   0.102 |   0.051 |
+ PROPFIND:D=0:R=207:F=GCT    |       6 |   0.243 |   0.588 |   0.349 |
+ PROPFIND:D=0:R=207:F=ST,GCT |     811 |   0.139 |  32.800 |   2.823 |
+ PROPFIND:D=1:R=207          |      57 |   0.153 |   4.611 |   2.369 |
+ PROPFIND:D=1:R=207:F=GET    |      60 |   1.676 |   8.089 |   3.971 |
+ PUT:R=201                   |       4 |   0.816 |   8.772 |   2.835 |
+ PUT:R=204                   |      10 |   0.414 |   8.968 |   1.512 |
+ PUT:R=412                   |      49 |   0.109 |   2.168 |   0.291 |
+ REPORT:D=1:R=207            |     136 |   0.092 |   9.778 |   1.505 |
+ REPORT:D=1:R=207:F=GET      |     276 |   0.092 |  12.138 |   1.865 |
+ REPORT:D=1:R=207:F=SC,GET   |      76 |   0.199 |  13.387 |   2.163 |
+ REPORT:R=207                |       1 |   0.156 |   0.156 |   0.156 |
+ REPORT:R=207:F=GET          |      18 |   0.102 |   0.323 |   0.155 |
+ ---------------------------------------------------------------------
+ 
+ **Response sizes (counts, bytes: gzip) (D=<depth> R=<result>)**
+ Response           |     cnt |       min |       max |       avg |
+ ------------------------------------------------------------------
+ PROPFIND:D=0:R=207 |     837 |       185 |       538 |       471 |
+ PROPFIND:D=1:R=207 |      70 |       557 |      9703 |      3911 |
+ PUT:R=412          |      49 |        40 |        40 |        40 |
+ REPORT:D=1:R=207   |     140 |       175 |     19863 |      3946 |
+ REPORT:R=207       |      19 |       732 |      1422 |       891 |
+ ------------------------------------------------------------------
+ 
+ **Response sizes (counts, bytes: plain) (D=<depth> R=<result>)**
+ Response           |     cnt |       min |       max |       avg |
+ ------------------------------------------------------------------
+ GET:R=200          |      98 |      9386 |     29371 |      9793 |
+ PROPFIND:D=1:R=207 |      47 |     61589 |     61589 |     61589 |
+ REPORT:D=1:R=207   |     348 |       332 |    345930 |     83838 |
+ ------------------------------------------------------------------
 
-**Request counters (D=<depth>)**
-Request            |     cnt | ratio |
---------------------------------------
-DELETE             |       4 |    0% |
-GET                |     225 |    5% |
-OPTIONS            |      23 |    0% |
-PROPFIND:D=0       |    1769 |   40% |
-PROPFIND:D=1       |     282 |    6% |
-PUT                |     298 |    6% |
-REPORT             |      53 |    1% |
-REPORT:D=0         |       2 |    0% |
-REPORT:D=1         |    1720 |   39% |
---------------------------------------
-                   |    4376 |  100% |
-
-**Response result counters ((D=<depth> R=<result>)**
-Response           |     cnt | ratio |
---------------------------------------
-DELETE:R=200       |       4 |    0% |
-GET:R=200          |     225 |    5% |
-OPTIONS:R=200      |      23 |    0% |
-PROPFIND:D=0:R=207 |    1769 |   41% |
-PROPFIND:D=1:R=207 |     282 |    6% |
-PUT:R=201          |      13 |    0% |
-PUT:R=204          |      17 |    0% |
-PUT:R=412          |     134 |    3% |
-REPORT:D=0:R=207   |       2 |    0% |
-REPORT:D=1:R=207   |    1720 |   40% |
-REPORT:R=207       |      53 |    1% |
---------------------------------------
-                   |    4242 |  100% |
-
-**Successful login counters**
-Login               |     cnt | ratio |
----------------------------------------
-user1               |     737 |   18% |
-user2               |     161 |    4% |
-user3               |      72 |    1% |
-user4               |     367 |    9% |
-user5               |     111 |    2% |
-user6               |    1211 |   30% |
-user7               |    1362 |   33% |
----------------------------------------
-                    |    4021 |  100% |
-
-**Response timings (counts, seconds) (D=<depth> R=<result>)**
-Response           |     cnt |     min |     max |     avg |
-------------------------------------------------------------
-DELETE:R=200       |       4 |   0.688 |   0.688 |   0.457 |
-GET:R=200          |     225 |   0.003 |   0.556 |   0.011 |
-OPTIONS:R=200      |      23 |   0.020 |   0.074 |   0.024 |
-PROPFIND:D=0:R=207 |    1769 |   3.541 |  18.925 |   1.963 |
-PROPFIND:D=1:R=207 |     282 |   5.887 |  39.226 |   9.595 |
-PUT:R=201          |      13 |   0.696 |  17.813 |   2.479 |
-PUT:R=204          |      17 |   1.485 |   5.764 |   1.116 |
-PUT:R=412          |     134 |   0.120 |  16.072 |   0.303 |
-REPORT:D=0:R=207   |       2 |   0.193 |   0.419 |   0.306 |
-REPORT:D=1:R=207   |    1720 |   9.108 |  17.606 |   1.192 |
-REPORT:R=207       |      53 |   0.152 |   0.202 |   0.108 |
-------------------------------------------------------------
-
-**Response sizes (counts, bytes: gzip) (D=<depth> R=<result>)**
-Response           |     cnt |       min |       max |       avg |
-------------------------------------------------------------------
-DELETE:R=200       |       4 |       189 |       195 |       191 |
-PROPFIND:D=0:R=207 |    1769 |       185 |       538 |       482 |
-PROPFIND:D=1:R=207 |      83 |       557 |     39794 |      3656 |
-PUT:R=412          |     134 |        40 |        40 |        40 |
-REPORT:D=0:R=207   |       2 |       176 |       176 |       176 |
-REPORT:D=1:R=207   |     280 |       175 |     19336 |      4366 |
-REPORT:R=207       |      53 |       632 |      1191 |       821 |
-------------------------------------------------------------------
-
-**Response sizes (counts, bytes: plain) (D=<depth> R=<result>)**
-Response           |     cnt |       min |       max |       avg |
-------------------------------------------------------------------
-GET:R=200          |     225 |      9386 |     29371 |      9741 |
-PROPFIND:D=1:R=207 |     199 |     17638 |    156654 |    103423 |
-REPORT:D=1:R=207   |    1440 |       331 |    341882 |     83132 |
-------------------------------------------------------------------
-
-**Other Events**
-Radicale server started: 2 Time(s)
-Radicale server stopped: 4 Time(s)
-Successful login: 4021 Time(s)
-
-**Unmatched Entries**
-Dec 03 07:12:33 server systemd[1]: Starting Radicale CalDAV and CardDAV server...: 1 Time(s)
-Dec 03 07:12:34 server systemd[1]: Started Radicale CalDAV and CardDAV server.: 1 Time(s)
-Dec 05 16:41:09 server systemd[1]: Started Radicale CalDAV and CardDAV server.: 1 Time(s)
-Dec 05 16:41:09 server systemd[1]: Starting Radicale CalDAV and CardDAV server...: 1 Time(s)
-Dec 05 16:41:09 server systemd[1]: Stopped Radicale CalDAV and CardDAV server.: 1 Time(s)
-Dec 05 16:41:09 server systemd[1]: radicale.service: Consumed 21min 16.170s CPU time.: 1 Time(s)
-Dec 05 16:41:09 server systemd[1]: radicale.service: Deactivated successfully.: 1 Time(s)
-Dec 05 16:41:14 server systemd[1]: Stopped Radicale CalDAV and CardDAV server.: 1 Time(s)
-Dec 05 16:41:14 server systemd[1]: radicale.service: Deactivated successfully.: 1 Time(s)
-
+ **Other Events**
+ Profiling data per request PROPFIND: 60 Time(s)
+ Profiling data per request REPORT: 9 Time(s)
+ Radicale server started: 2 Time(s)
+ Radicale server stopped: 4 Time(s)
+ Successful login: 1532 Time(s)
+ 
+ **Unmatched Entries**
+ Failed to start Radicale CalDAV and CardDAV server.: 2 Time(s)
+ Started Radicale CalDAV and CardDAV server.: 7 Time(s)
+ Starting Radicale CalDAV and CardDAV server...: 7 Time(s)
+ Stopped Radicale CalDAV and CardDAV server.: 7 Time(s)
 ```
 
 
