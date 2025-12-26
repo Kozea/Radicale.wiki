@@ -30,111 +30,82 @@ cat radicale.log | LOGWATCH_DETAIL_LEVEL=10 perl contrib/logwatch/radicale
 journalctl -b 0 -u radicale | LOGWATCH_DETAIL_LEVEL=10 perl contrib/logwatch/radicale
 ```
 
-### Example output as of 3.5.10
+### Example output as of 3.5.11
+
+#### Detail = Low
 
 ```
- **Loglevel counters**
- Loglevel           |     cnt | ratio |
- --------------------------------------
- CRITICAL           |       5 |    0% |
- INFO               |    5082 |   98% |
- WARNING            |      49 |    0% |
- --------------------------------------
-                    |    5136 |  100% |
- 
- **Request counters (D=<depth>)**
- Request            |     cnt | ratio |
- --------------------------------------
- GET                |      98 |    5% |
- OPTIONS            |       6 |    0% |
- PROPFIND:D=0       |     837 |   49% |
- PROPFIND:D=1       |     117 |    6% |
- PUT                |     112 |    6% |
- REPORT             |      19 |    1% |
- REPORT:D=1         |     488 |   29% |
- --------------------------------------
-                    |    1677 |  100% |
- 
- **Response result counters ((D=<depth> R=<result>)**
- Response           |     cnt | ratio |
- --------------------------------------
- GET:R=200          |      98 |    6% |
- OPTIONS:R=200      |       6 |    0% |
- PROPFIND:D=0:R=207 |     837 |   51% |
- PROPFIND:D=1:R=207 |     117 |    7% |
- PUT:R=201          |       4 |    0% |
- PUT:R=204          |      10 |    0% |
- PUT:R=412          |      49 |    3% |
- REPORT:D=1:R=207   |     488 |   29% |
- REPORT:R=207       |      19 |    1% |
- --------------------------------------
-                    |    1628 |  100% |
- 
- **Successful login counters**
- Login               |     cnt | ratio |
- ---------------------------------------
- user1               |     345 |   22% |
- user2               |      62 |    4% |
- user3               |     221 |   14% |
- user4               |      56 |    3% |
- user5               |     225 |   14% |
- user6               |     623 |   40% |
- ---------------------------------------
-                     |    1532 |  100% |
- 
- **Response timings (counts, seconds) (D=<depth> R=<result> F=<flags>)**
- *  Flags: ST:sync-token SC:sync-collection GCT:getctag GET:getetag
- Response                    |     cnt |     min |     max |     avg |
- ---------------------------------------------------------------------
- GET:R=200                   |      98 |   0.001 |   0.585 |   0.014 |
- OPTIONS:R=200               |       6 |   0.020 |   0.040 |   0.028 |
- PROPFIND:D=0:R=207          |      20 |   0.027 |   0.102 |   0.051 |
- PROPFIND:D=0:R=207:F=GCT    |       6 |   0.243 |   0.588 |   0.349 |
- PROPFIND:D=0:R=207:F=ST,GCT |     811 |   0.139 |  32.800 |   2.823 |
- PROPFIND:D=1:R=207          |      57 |   0.153 |   4.611 |   2.369 |
- PROPFIND:D=1:R=207:F=GET    |      60 |   1.676 |   8.089 |   3.971 |
- PUT:R=201                   |       4 |   0.816 |   8.772 |   2.835 |
- PUT:R=204                   |      10 |   0.414 |   8.968 |   1.512 |
- PUT:R=412                   |      49 |   0.109 |   2.168 |   0.291 |
- REPORT:D=1:R=207            |     136 |   0.092 |   9.778 |   1.505 |
- REPORT:D=1:R=207:F=GET      |     276 |   0.092 |  12.138 |   1.865 |
- REPORT:D=1:R=207:F=SC,GET   |      76 |   0.199 |  13.387 |   2.163 |
- REPORT:R=207                |       1 |   0.156 |   0.156 |   0.156 |
- REPORT:R=207:F=GET          |      18 |   0.102 |   0.323 |   0.155 |
- ---------------------------------------------------------------------
- 
- **Response sizes (counts, bytes: gzip) (D=<depth> R=<result>)**
- Response           |     cnt |       min |       max |       avg |
- ------------------------------------------------------------------
- PROPFIND:D=0:R=207 |     837 |       185 |       538 |       471 |
- PROPFIND:D=1:R=207 |      70 |       557 |      9703 |      3911 |
- PUT:R=412          |      49 |        40 |        40 |        40 |
- REPORT:D=1:R=207   |     140 |       175 |     19863 |      3946 |
- REPORT:R=207       |      19 |       732 |      1422 |       891 |
- ------------------------------------------------------------------
- 
- **Response sizes (counts, bytes: plain) (D=<depth> R=<result>)**
- Response           |     cnt |       min |       max |       avg |
- ------------------------------------------------------------------
- GET:R=200          |      98 |      9386 |     29371 |      9793 |
- PROPFIND:D=1:R=207 |      47 |     61589 |     61589 |     61589 |
- REPORT:D=1:R=207   |     348 |       332 |    345930 |     83838 |
- ------------------------------------------------------------------
+**Loglevel counters**
+Loglevel           |     cnt |     ratio |
+------------------------------------------
+INFO               |   38506 |   99.455% |
+WARNING            |     211 |    0.545% |
+------------------------------------------
+                   |   38717 |  100.000% |
 
- **Other Events**
- Profiling data per request PROPFIND: 60 Time(s)
- Profiling data per request REPORT: 9 Time(s)
- Radicale server started: 2 Time(s)
- Radicale server stopped: 4 Time(s)
- Successful login: 1532 Time(s)
- 
- **Unmatched Entries**
- Failed to start Radicale CalDAV and CardDAV server.: 2 Time(s)
- Started Radicale CalDAV and CardDAV server.: 7 Time(s)
- Starting Radicale CalDAV and CardDAV server...: 7 Time(s)
- Stopped Radicale CalDAV and CardDAV server.: 7 Time(s)
+**Request counters (D=<depth>)**
+Request      |     cnt |     ratio |
+------------------------------------
+DELETE       |       4 |    0.031% |
+GET          |     656 |    5.030% |
+OPTIONS      |     111 |    0.851% |
+PROPFIND:D=0 |    5707 |   43.759% |
+PROPFIND:D=1 |     876 |    6.717% |
+PUT          |     490 |    3.757% |
+REPORT       |      74 |    0.567% |
+REPORT:D=0   |       8 |    0.061% |
+REPORT:D=1   |    5116 |   39.227% |
+------------------------------------
+                   |   13042 |  100.000% |
+
+**Response result counters ((D=<depth> R=<result>)**
+Response           |     cnt |     ratio |
+------------------------------------------
+DELETE:R=200       |       4 |    0.031% |
+GET:R=200          |     656 |    5.113% |
+OPTIONS:R=200      |     111 |    0.865% |
+PROPFIND:D=0:R=207 |    5707 |   44.478% |
+PROPFIND:D=1:R=207 |     876 |    6.827% |
+PUT:R=201          |      28 |    0.218% |
+PUT:R=204          |      40 |    0.312% |
+PUT:R=412          |     211 |    1.644% |
+REPORT:D=0:R=207   |       8 |    0.062% |
+REPORT:D=1:R=207   |    5116 |   39.872% |
+REPORT:R=207       |      74 |    0.577% |
+------------------------------------------
+                   |   12831 |  100.000% |
+
+**Other Events**
+Profiling data per request PROPFIND: 563 Time(s)
+Profiling data per request REPORT: 6 Time(s)
+Radicale server started: 2 Time(s)
+Radicale server stopped: 2 Time(s)
+Successful login: 12188 Time(s)
+
+**Unmatched Entries**
+Starting Radicale CalDAV and CardDAV server...: 1 Time(s)
+Started Radicale CalDAV and CardDAV server.: 1 Time(s)
+Started Radicale CalDAV and CardDAV server.: 1 Time(s)
+Starting Radicale CalDAV and CardDAV server...: 1 Time(s)
+Stopped Radicale CalDAV and CardDAV server.: 1 Time(s)
+radicale.service: Consumed 1h 8min 15.324s CPU time, 149.8M memory peak.: 1 Time(s)
+radicale.service: Deactivated successfully.: 1 Time(s)
 ```
 
+#### Other detail levels
 
+Detail level can be tweaked by adjusting configuration file `/etc/logwatch/conf/services/radicale.conf`, e.g.
+
+```
+# LOGWATCH_DETAIL_LEVEL=5
+Detail = Medium
+```
+or
+```
+# LOGWATCH_DETAIL_LEVEL=10
+Detail = High
+```
+
+Higher detail levels are supported, but should only be used for manual runs (can create long reports).
 
 
