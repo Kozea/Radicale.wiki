@@ -8,8 +8,11 @@ Before reporting a new issue, please:
     * https://github.com/EBIvariation/vcf-validator
     * https://gitlab.com/engmark/vcard/
   * If unsucessful, check what kind of software has generated the item and check for update/issues here
-* **Check whether it can be reproduced with latest server software**
-* Check for any open/closed items in
+  * If successful, since 3.5.11 a particular item can be verified with (**Check whether it can be reproduced with latest version of server software**)
+```
+radicale --verify-item /path/to/item.txt
+```
+* Check for any open/closed issues/discussions in
   * https://github.com/Kozea/Radicale/issues
   * https://github.com/Kozea/Radicale/discussions
 
