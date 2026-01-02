@@ -50,7 +50,7 @@ TODO: add Ubuntu LTS
 
 | **Module** | **Version** | **URL** | **Comment** | **Radicale<br>Version** |
 |-|-|-|-|-|
-| vobject | >= 0.9.6 | https://pypi.org/project/vobject/ | Github<br>Legacy: https://github.com/eventable/vobject<br>Successor: https://github.com/py-vobject/vobject | |
+| vobject | >= 0.9.6 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | |
 | defusedxml | >= 0.6.0 | https://pypi.org/project/defusedxml/ | | |
 | passlib | >= 1.7.2 | https://pypi.org/project/passlib/ | | |
 | bcrypt | >= 4.0.0 ??? | https://pypi.org/project/bcrypt/ | required in case of `htpasswd` file user authentication uses such hashes | |
