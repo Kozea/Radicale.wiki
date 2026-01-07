@@ -59,6 +59,7 @@ TODO: add Ubuntu LTS
 | pika | >= 1.1.0 | https://pypi.org/project/pika/ | required for RabbitMQ hook support | >= 3.2.0 |
 | ldap3 | >= ? | https://pypi.org/project/ldap3/ | required for user authentication via LDAP | >= 3.3.0 |
 | pam | >= 2.0.2 | https://pypi.org/project/python-pam/ | required for user authentication via PAM | >= 3.4.2 |
+| packaging | | https://pypi.org/project/packaging/ | required for module version checks | >= 3.6.0 |
 
 # Radicale Installation
 
