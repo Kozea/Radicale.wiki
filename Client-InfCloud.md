@@ -36,6 +36,14 @@ unzip -d /usr/lib/python3.9/site-packages/radicale/web/internal_data/ /tmp/InfCl
 
 #### Fedora/Enterprise Linux
 
+##### Via RPM
+
+```
+dnf install radicale3-InfCloud
+```
+
+##### Manual
+
 ```bash
 ## Example for version 0.13.1
 # Take from temporary directory
@@ -43,6 +51,8 @@ unzip -d /usr/lib/python3.9/site-packages/radicale/web/internal_data/ /tmp/InfCl
 unzip -d /var/www/html/ /tmp/InfCloud_0.13.1.zip
 ```
 ## Cleanup (common)
+
+(i) not required in case installed via RPM
 
 Following files can be removed
 
