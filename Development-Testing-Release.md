@@ -98,7 +98,7 @@ tox -c pyproject.toml
 Define version
 
 ```bash
-VERSION=x.y.z"
+VERSION="x.y.z"
 ```
 
 | File | Action |
