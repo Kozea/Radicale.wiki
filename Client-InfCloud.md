@@ -1,3 +1,5 @@
+(!) Extension module available at https://github.com/Unrud/RadicaleInfCloud is stale since 4 years and since 3.5.10 incompatible because of internal API changes.
+
 # General
 
 * Source: https://inf-it.com/open-source/clients/infcloud/
@@ -17,13 +19,22 @@ wget -P /tmp/ https://inf-it.com/open-source/download/InfCloud_0.13.1.zip
 
 Since Radicale 3.5.0 a bundled installation is supported with configuration-change-on-the fly (tested with 0.13.1)
 
-**Adjust the destination directory according to your deployment**
+#### Fedora/Enterprise Linux
+
+Adjust the destination directory according to your deployment
 
 ```bash
-## Example for version 0.13.1 and Enterprise Linux 9
+## Example for version 0.13.1 using Python 3.9
 # Take from temporary directory
 # Extract into Radicale's web/internal_data directory
 unzip -d /usr/lib/python3.9/site-packages/radicale/web/internal_data/ /tmp/InfCloud_0.13.1.zip
+```
+
+#### PIP based installations
+
+```bash
+PY_PACK=$(pip show radicale | grep "Location: " | awk -F ' ' '{print $2}')
+unzip -o -d ${PY_PACK}/radicale/web/internal_data/ /tmp/InfCloud_0.13.1.zip
 ```
 
 ## Dedicated Installation
