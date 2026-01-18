@@ -52,9 +52,9 @@ TODO: add Ubuntu LTS
 |-|-|-|-|-|
 | vobject | >= 0.9.6 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | |
 | defusedxml | >= 0.6.0 | https://pypi.org/project/defusedxml/ | | |
-| passlib | >= 1.7.2 | https://pypi.org/project/passlib/ | https://foss.heptapod.net/python-libs/passlib<br>_(stale since 2020)_ | < 3.6.0 |
-| passlib(libpass) | >= 1.9.3 | https://pypi.org/project/libpass/ | Github: https://github.com/notypecheck/passlib | >= 3.6.0 |
-| bcrypt | >= 4.0.0 ??? | https://pypi.org/project/bcrypt/ | required in case of `htpasswd` file user authentication uses such hashes | |
+| passlib | >= 1.7.2 | https://pypi.org/project/passlib/ | https://foss.heptapod.net/python-libs/passlib<br>_(stale since 2020 but still supported)_ | < 3.6.0 |
+| passlib(libpass) | >= 1.9.3 | https://pypi.org/project/libpass/ | Github: https://github.com/notypecheck/passlib<br>required for bcrypt >= 5.0.0 | >= 3.6.0 |
+| bcrypt | >= 4.0.0 ??? | https://pypi.org/project/bcrypt/ | required in case of `htpasswd` file user authentication uses such hashes<br>bcrypt >= 5.0.0 requires passlib(libpass) >= 1.9.3 | |
 | argon2-cffi | >= 21.3.0 ??? | https://pypi.org/project/argon2-cffi/ | required in case of `htpasswd` file user authentication uses such hashes | >= 3.5.3 |
 | pika | >= 1.1.0 | https://pypi.org/project/pika/ | required for RabbitMQ hook support | >= 3.2.0 |
 | ldap3 | >= ? | https://pypi.org/project/ldap3/ | required for user authentication via LDAP | >= 3.3.0 |
