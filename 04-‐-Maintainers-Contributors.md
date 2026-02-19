@@ -9,7 +9,7 @@
 | project | [@liZe](https://github.com/liZe) |
 | wiki | [@pbiering](https://github.com/pbiering) |
 | main code | [@pbiering](https://github.com/pbiering) |
-| internal web pages | [@MatthewHana](https://github.com/MatthewHana) |
+| internal web pages | [@MatthewHana](https://github.com/MatthewHana) [@maxberger](https://github.com/maxberger) |
 | authentication/ldap | [@petervarkoly](https://github.com/petervarkoly) [@marschap](https://github.com/marschap) |
 | authentication/dovecot | [@sysnux](https://github.com/sysnux) |
 | hook/rabbotmq | [@freakmaxi](https://github.com/freakmaxi) |
