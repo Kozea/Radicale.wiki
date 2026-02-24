@@ -152,6 +152,12 @@ git checkout master
 
 ## Turn back master to devel
 
+Define version
+
+```bash
+VERSION_DEV="x.y.z"
+```
+
 | File | Action |
 |-|-|
 | CHANGELOG.md | add new section with `$VERSIONnext.dev` |
@@ -161,7 +167,7 @@ git checkout master
 Commit changes
 
 ```bash
-git commit -a 
+git commit -a -m "Development $VERSION_DEV"
 ```
 
 Push
