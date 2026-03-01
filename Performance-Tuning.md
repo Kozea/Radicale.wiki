@@ -4,10 +4,13 @@ Several hints are available for tuning the performance
 
 # Performance impacts in general
 * huge amount of items to lookup
+  * optimized _>= 3.7.0_
 * slow CPU
+  * especially in case `use_mtime_and_size_for_item_cache = False`
 * less memory for to be used by OS for caching file system access
 * slow disk read access
-* slow disk write access (in case of item cache must be rebuilded)
+* slow disk write access
+  * in case of item cache must be rebuilded
 * high parallel access e.g. caused by too small sync intervals
 
 # Filesystem
@@ -35,7 +38,7 @@ TODO: add recommendations for min/max
 
 ### Caching method of item cache
 
-(i) supported since 3.3.2, code optimized since 3.5.10
+(_>= 3.3.2_ , code optimized _>= 3.5.10_)
 
 In case collections with higher amount of items it can be that PROPFIND and REPORT requests are slow and even PUT requests take some time. In this case consider change of caching method enabling `use_mtime_and_size_for_item_cache` replacing SHA256 (cached items will be rebuilded on first touch).
 
@@ -45,7 +48,7 @@ Background: it changes the cache content verification from SHA256(item) to files
 
 ## Location of caching folder 
 
-(i) supported since 3.3.2
+(_>= 3.3.2_)
 
 In case collections are stored on a network filesystem, e.g. NFS or GlusterFS it can make sense to keep the cache on local node either disk or even shared memory. Check following options 
 * `filesystem_cache_folder`
@@ -53,7 +56,7 @@ In case collections are stored on a network filesystem, e.g. NFS or GlusterFS it
 
 # Profiling
 
-(i) supported since 3.5.10
+(_>= 3.5.10_)
 
 ## Profiling per request
 
