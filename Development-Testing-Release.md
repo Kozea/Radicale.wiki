@@ -73,7 +73,16 @@ Note: in case of strange errors add option `-r` for recreation of environment
 tox -c pyproject.toml
 ```
 
-(more coming next)
+#### Parts of complete test suite
+
+```bash
+tox -c pyproject.toml -e py
+tox -c pyproject.toml -e flake8
+tox -c pyproject.toml -e isort
+tox -c pyproject.toml -e mypy
+tox -c pyproject.toml -e integ_test  # >= 3.7.0
+
+```
 
 # Release
 
