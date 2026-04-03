@@ -1,4 +1,7 @@
-## Radicale DAV Extensions
+# Radicale DAV Extensions
+
+## Properties
+
 Radicale uses standard DAV protocol extensions as defined in RFC 4918, however, some custom extensions are used to enhance the functionality of the Radicale Web UI client. These custom protocols are not used by the Radicale server when processing CalDAV and CardDAV requests and do not need to be supported by any clients.
 
 ### displayname
@@ -6,6 +9,23 @@ The ```displayname``` extension is used to retrieve the display name of a collec
 
 ### getcontentcount
 The ```getcontentcount``` extension is used to retrieve the number of individual items within a collection. It can only be used for collections. It returns an integer of the total number of items stores or a 0 if there was an error (or no items are found).
+
+
+### current-user-privilege-set
+
+Extension of priviledges
+
+#### RADICALE:share-token
+
+_(>= 3.7.0)_
+
+The ```RADICALE:share-token``` priviledge shows whether the href is permitted to be shared by token.
+
+#### RADICALE:share-map
+
+_(>= 3.7.0)_
+
+The ```RADICALE:share-map``` priviledge shows whether the href is permitted to be shared by map.
 
 ## XML Namespace
 The XML namespace of the Radicale custom DAV extensions is ```http://radicale.org/ns/``` and the XML prefix is ```RADICALE```. An example of using the Radicale namespace in a DAV request would look like this:
@@ -26,3 +46,4 @@ The XML namespace of the Radicale custom DAV extensions is ```http://radicale.or
 	</prop>
 </propfind>
 ```
+
