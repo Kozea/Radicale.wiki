@@ -13,19 +13,19 @@ The ```getcontentcount``` extension is used to retrieve the number of individual
 
 ### current-user-privilege-set
 
-Extension of priviledges
+Extension of privileges
 
 #### RADICALE:share-token
 
 _(>= 3.7.0)_
 
-The ```RADICALE:share-token``` priviledge shows whether the href is permitted to be shared by token.
+The ```RADICALE:share-token``` privilege shows whether the href is permitted to be shared by token.
 
 #### RADICALE:share-map
 
 _(>= 3.7.0)_
 
-The ```RADICALE:share-map``` priviledge shows whether the href is permitted to be shared by map.
+The ```RADICALE:share-map``` privilege shows whether the href is permitted to be shared by map.
 
 ## XML Namespace
 The XML namespace of the Radicale custom DAV extensions is ```http://radicale.org/ns/``` and the XML prefix is ```RADICALE```. An example of using the Radicale namespace in a DAV request would look like this:
