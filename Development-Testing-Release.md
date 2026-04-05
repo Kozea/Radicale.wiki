@@ -169,9 +169,9 @@ VERSION_DEV="x.y.z"
 
 | File | Action |
 |-|-|
-| CHANGELOG.md | add new section with `$VERSIONnext.dev` |
-| setup.py.legacy | replace `$VERSION` with `$VERSIONnext.dev` |
-| pyproject.toml | replace `$VERSION` with `$VERSIONnext.dev` |
+| CHANGELOG.md | add new section with `$VERSION_DEV.dev` |
+| setup.py.legacy | replace `$VERSION` with `$VERSION_DEV.dev` |
+| pyproject.toml | replace `$VERSION` with `$VERSION_DEV.dev` |
 
 Commit changes
 
