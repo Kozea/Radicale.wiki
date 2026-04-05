@@ -1,6 +1,12 @@
-# Radicale v3
+# Flexible collection sharing
 
-"radicale" is a lightwide CalDAV/CardDAV server and supporting sharing of collections only on server side with static configuration.
+_(>= 3.7.0)_
+
+Flexible collection sharing is supported on any operating system by using internal database and internal overlay mechanisms including on-the-fly conversions: https://github.com/Kozea/Radicale/blob/master/SHARING.md
+
+# Static collection sharing
+
+Static collection sharing is supported only on Unix systems taking advantage of softlinked directories.
 
 ## Sharing Collections with other configured users
 
