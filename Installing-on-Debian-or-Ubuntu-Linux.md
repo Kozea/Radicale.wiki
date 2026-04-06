@@ -1,6 +1,6 @@
-# Debian 12
+# Usermode
 
-## Debian 12 "usermode"
+## Debian/Ubuntu
 
 ### Preparation
 
@@ -26,14 +26,23 @@ pipx ensurepath
 pipx run radicale --logging-level info --storage-filesystem-folder=~/.var/lib/radicale/collections
 ```
 
-## Debian 12 "systemwide"
+# Systemwide
+
+Unfortunatly LTS versions stay on old version for unknown reason
+
+## Packages
+
+### Ubuntu
+
+See also
+* https://packages.ubuntu.com/search?keywords=radicale
+
+### Debian
 
 See also
 * https://packages.debian.org/radicale
 
-ATTENTION: as of 2025-01-31 only version 3.1.8 is available for "bookworm"
-
-### Installation
+## Installation
 
 ```
 # as root user
