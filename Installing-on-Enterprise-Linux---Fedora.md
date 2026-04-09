@@ -5,6 +5,11 @@ See also
 
 ## Server
 
+### Preparation
+
+ * Fedora: nothing-to-do
+ * Enterprise Linux: enable EPEL repository
+
 ### Installation
 
 ```bash
