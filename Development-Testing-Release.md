@@ -60,9 +60,17 @@ pytest radicale/tests/test_base.py -k test_overwrite_collection
 
 #### Verbose logging
 
+##### logging on debug level
+
 Example:
 ```
 pytest -v --log-cli-level=DEBUG radicale/tests/test_base.py -k test_overwrite_collection
+```
+
+##### logging on trace level
+
+```
+PYTEST_RADICALE_LOGLEVEL=trace pytest -v --log-cli-level=5 --log-level 5 radicale/tests/test_sharing.py -k test_sharing_api_token_ics_bday
 ```
 
 ### Complete test suite
