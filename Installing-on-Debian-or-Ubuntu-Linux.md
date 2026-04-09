@@ -28,7 +28,13 @@ pipx run radicale --logging-level info --storage-filesystem-folder=~/.var/lib/ra
 
 # Systemwide
 
-Unfortunatly LTS versions stay on old version for unknown reason
+Unfortunatly LTS versions stay on old version for unknown reason and **cannot be recommended to use as underlying OS for such purpose**.
+
+Recommendation: use Enterprise Linux instead -> https://github.com/Kozea/Radicale/wiki/Installing-on-Enterprise-Linux---Fedora
+
+See also
+  * https://github.com/Kozea/Radicale/discussions/1686
+  * https://github.com/Kozea/Radicale/discussions/2072
 
 ## Packages
 
