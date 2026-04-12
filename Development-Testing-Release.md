@@ -91,9 +91,9 @@ tox -c pyproject.toml -e mypy
 tox -c pyproject.toml -e integ_test  # >= 3.7.0
 ```
 
-## Hints
+### Hints
 
-## Run tests on a different mounted file system
+#### Run tests on a different mounted file system
 
 ```
 ## Example for running test on a mounted VFAT system on Linux
