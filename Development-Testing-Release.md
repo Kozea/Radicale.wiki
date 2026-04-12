@@ -89,8 +89,19 @@ tox -c pyproject.toml -e flake8
 tox -c pyproject.toml -e isort
 tox -c pyproject.toml -e mypy
 tox -c pyproject.toml -e integ_test  # >= 3.7.0
+```
+
+## Hints
+
+## Run tests on a different mounted file system
 
 ```
+## Example for running test on a mounted VFAT system on Linux
+TEMP=/srv/vfat-coll/ pytest ...
+```
+
+
+
 
 # Release
 
