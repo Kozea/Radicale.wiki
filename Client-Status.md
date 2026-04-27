@@ -13,3 +13,9 @@
 | Contacts on macOS | Program | yes | no |
 
 (a) https://github.com/Kozea/Radicale/discussions/1581
+
+# Hints
+
+## MacOS 
+
+- OS prevents sending credentials if connection is not protected by TLS (HTTPS)
