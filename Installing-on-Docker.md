@@ -20,7 +20,14 @@ There is also a third party automatically built and published Docker image on Do
 
 ### Trust
 
-The person behind this auto-built image is - https://www.grepular.com / https://github.com/mikecardwell / https://gitlab.com/mikecardwell and it's origin is this discussion - https://github.com/Kozea/Radicale/discussions/1745
+The person behind this auto-built image is - https://www.grepular.com / https://github.com/mikecardwell / https://gitlab.com/mikecardwell and its origin is this discussion - https://github.com/Kozea/Radicale/discussions/1745
+
+## Alternative image with vCard v4.0 support
+
+A third party image supporting vCard 4.0 is available at ghcr.io/wutr/radicale-vcardv4-docker. This image is built once a day using GitHub actions, _if_ a newer release of Radicale (compared to the previously built image) is available. It is based on the official release's Docker file. This image is a stop-gap solution until https://github.com/py-vobject/vobject releases v1.0.0 which should include vCard v4.0 support.
+
+### Trust
+The person behind this auto-built image is https://wwww.github.com/wutr and its origin is this discussion: https://github.com/Kozea/Radicale/discussions/2106
 
 ## Example run using docker command
 
