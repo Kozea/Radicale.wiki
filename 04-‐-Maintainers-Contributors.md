@@ -12,7 +12,7 @@
 | internal web pages | [@MatthewHana](https://github.com/MatthewHana) [@maxberger](https://github.com/maxberger) |
 | authentication/ldap | [@petervarkoly](https://github.com/petervarkoly) [@marschap](https://github.com/marschap) |
 | authentication/dovecot | [@sysnux](https://github.com/sysnux) |
-| hook/rabbotmq | [@freakmaxi](https://github.com/freakmaxi) |
+| hook/rabbitmq | [@freakmaxi](https://github.com/freakmaxi) |
 | hook/email | [@nwithan8](https://github.com/nwithan8) |
 | Docker images | [@kalsi-avneet](https://github.com/kalsi-avneet) |
 | RPMs for Fedora/EPEL | [@pbiering](https://github.com/pbiering) |
