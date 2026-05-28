@@ -89,6 +89,7 @@ tox -c pyproject.toml -e flake8
 tox -c pyproject.toml -e isort
 tox -c pyproject.toml -e mypy
 tox -c pyproject.toml -e integ_test  # >= 3.7.0
+tox -c pyproject.toml -e html5validator  # >= 3.7.0
 ```
 
 ### Hints
