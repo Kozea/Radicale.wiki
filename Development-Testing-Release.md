@@ -19,7 +19,10 @@ Check for announced downtime: https://coveralls.io/ -> restart workflow after ex
 * Fedora / Enterprise Linux
 
 ```bash
+## base tests
 dnf install python3-pytest python-tox python-typeguard python-flake8
+## integ_test (required by "chromium_headless_shell")
+dnf install mesa-libgbm
 ```
 (TODO: other OS/distributions)
 
