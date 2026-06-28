@@ -48,9 +48,12 @@ TODO: add Ubuntu LTS
 
 ### External Modules
 
+(work-in-progress)
+
 | **Module** | **Version** | **URL** | **Comment** | **Dependencies** | **Radicale<br>Version** |
 |-|-|-|-|-|-|
 | vobject | >= 0.9.6 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | | |
+| pytz | | https://pypi.org/project/pytz/ | required for timezone conversion by vobject | | |
 | defusedxml | >= 0.6.0 | https://pypi.org/project/defusedxml/ | | |
 | passlib | >= 1.7.2 | https://pypi.org/project/passlib/ | https://foss.heptapod.net/python-libs/passlib<br>_(stale since 2020 but still supported)_ | bcrypt < 5.0.0 | < 3.6.0 | 
 | passlib(libpass) | >= 1.9.3 | https://pypi.org/project/libpass/ | Github: https://github.com/notypecheck/passlib | bcrypt >= 5.0.0 | >= 3.6.0 |
@@ -61,6 +64,7 @@ TODO: add Ubuntu LTS
 | ldap3 | >= ? | https://pypi.org/project/ldap3/ | required for user authentication via LDAP | | >= 3.3.0 |
 | pam | >= 2.0.2 | https://pypi.org/project/python-pam/ | required for user authentication via PAM | | >= 3.4.2 |
 | packaging | | https://pypi.org/project/packaging/ | required for module version checks | | >= 3.6.0 |
+| datetime| | https://pypi.org/project/pytz/ | required for timezone conversion
 
 (1) in case bcrypt < 5.0.0 and radicale >= 3.6.0 is used one can downgrade/revert dependency change by
 ```
