@@ -1,3 +1,27 @@
+# Overview
+
+## Collection Sharing per user
+
+| Method | Supported | File System Requirement |
+|-|-|-|
+| Softlink | >= 2.0.0 | softlink-support |
+| Flexible via API | >= 3.7.0 | (none) |
+
+## Collection Sharing per group membership
+
+| Method | Supported | File System Requirement |
+|-|-|-|
+| Static config | >= 3.3.0 (1) | case-sensitive |
+| Flexible via API | >= 3.8.0 | (none) |
+
+(1) started with LDAP, since 3.8.0 group membership handling is extended
+
+## Collection Sharing per user's realm
+
+| Method | Supported | File System Requirement |
+|-|-|-|
+| Flexible via API | >= 3.8.0 | (none) |
+
 # Flexible collection sharing
 
 _(>= 3.7.0)_
