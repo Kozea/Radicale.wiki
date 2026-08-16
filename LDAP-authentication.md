@@ -26,8 +26,8 @@ Following parameter are available. No default values are provided that means you
   Default is unset, in which case the login name is used as the username
 
 ## Using LDAP group membership of users
-There is an additional parameter `ldap_load_groups`. Settings this to `True` the `memberOf` LDAP-attributes of the user will be evaluated and can be used for the handling of access rights management and to the access the group calendars.
-The group calendars will not be created automatically but you have to create it on demand. After next access to the server the new calendar is visible for all member of the group. Here is a script to create group calendar with random color.
+There is an additional parameter `ldap_load_groups`. Settings this to `True` the `memberOf` LDAP-attributes of the user will be evaluated and can be used for the handling of access rights management and to the access the group collections.
+The group collections will not be created automatically but you have to create it on demand. After next access to the server the new collection is visible for all member of the group. Here is a script to create a group calendar with random color.
 
 ```
 #!/bin/bash
@@ -54,18 +54,18 @@ chown -R radicale /var/lib/radicale/collections/collection-root/GROUPS/${base64n
 You can use the group membership also for managing the rights. For example you want to give everyone read rights to the group calendars in which he is a member and write access to the member of the group administrators. This can you achieved with following rules:
 
 ```
-[calendarsWriter]
+[collectionsWriter]
 groups: administrators
 collection: GROUPS/[^/]+
 permissions: rw
 
-[calendarsReader]
+[collectionsReader]
 user: .+
 collection: GROUPS/[^/]+
 permissions: r
 ```
 
-**Important** The members of the group administrators have only write access to the group calendars in which he is a member.
+**Important** The members of the group administrators have only write access to the group collections in which he is a member.
 
 # Examples
 
