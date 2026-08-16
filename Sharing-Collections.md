@@ -4,7 +4,7 @@
 
 | Method | Supported | File System Requirement |
 |-|-|-|
-| Softlink | >= 2.0.0 | softlink-support |
+| Static via softlink | >= 2.0.0 | softlink-support |
 | Flexible via API | >= 3.7.0 | (none) |
 
 ## Collection Sharing per group membership
@@ -24,11 +24,19 @@
 
 # Flexible collection sharing
 
-_(>= 3.7.0)_
+_(>= 3.7.0 per user)_
+
+_(>= 3.8.0 per user's group membership or realm)_
 
 Flexible collection sharing is supported on any operating system by using internal database and internal overlay mechanisms including on-the-fly conversions: https://github.com/Kozea/Radicale/blob/master/SHARING.md
 
-# Static collection sharing
+# Static collection sharing per group
+
+_(>= 3.3.0)_
+
+See [LDAP-authentication section of Radicale's wiki](https://github.com/Kozea/Radicale/wiki/LDAP-authentication)
+
+# Static collection sharing per user
 
 Static collection sharing is supported only on Unix systems taking advantage of softlinked directories.
 
