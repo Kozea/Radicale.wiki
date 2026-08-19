@@ -77,7 +77,7 @@ sed -i 's|libpass[^"]*|passlib|' setup.py.legacy
 - [[Simple installation]].
 - [[Production-ready installation]].
 - [[Installing on OpenBSD]]
-- [[Installing on Debian Linux]]
+- [[Installing on Debian or Ubuntu Linux]]
 - [[Installing on Docker]]
 
 # Server configuration
