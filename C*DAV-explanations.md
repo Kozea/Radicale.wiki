@@ -1,5 +1,6 @@
 (i) work in progress, for more see related RFCs
 * [RFC4791: Calendaring Extensions to WebDAV (CalDAV)](https://www.rfc-editor.org/rfc/rfc4791)
+* [RFC5545:  Internet Calendaring and Scheduling Core Object Specification (iCalendar)](https://www.rfc-editor.org/info/rfc5545)
 * [RFC6352: CardDAV: vCard Extensions to Web Distributed Authoring and Versioning (WebDAV)](https://www.rfc-editor.org/rfc/rfc6352)
 * [RFC6578: CardDAV: Collection Synchronization for Web Distributed Authoring and Versioning (WebDAV)](https://www.rfc-editor.org/rfc/rfc6578)
 
