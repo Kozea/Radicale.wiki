@@ -14,6 +14,16 @@ Check for announced downtime: https://coveralls.io/ -> restart workflow after ex
 
 ## Preparation
 
+### Installation of dependencies
+
+* Fedora / Enterprise Linux
+
+```bash
+dnf install python3-ldap3 python3-waitress python3-pam python3-bcrypt python3-argon2-cffi
+```
+
+(TODO: other OS/distributions)
+
 ### Installation of test frameworks
 
 * Fedora / Enterprise Linux
