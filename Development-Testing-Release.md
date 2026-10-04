@@ -105,6 +105,14 @@ tox -c pyproject.toml -e integ_test  # >= 3.7.0
 tox -c pyproject.toml -e html5validator  # >= 3.7.0
 ```
 
+#### There are more internal tests defined not executed automatically
+
+Example:
+
+```bash
+tox -c pyproject.toml -e js  # >= 3.8.2
+```
+
 ### Hints
 
 #### Run tests on a different mounted file system
