@@ -86,7 +86,7 @@ pytest -v --log-cli-level=DEBUG radicale/tests/test_base.py -k test_overwrite_co
 PYTEST_RADICALE_LOGLEVEL=trace pytest -v --log-cli-level=5 --log-level 5 radicale/tests/test_sharing.py -k test_sharing_api_token_ics_bday
 ```
 
-### Complete test suite
+### Run "default" test suite
 
 Note: in case of strange errors add option `-r` for recreation of environment
 
@@ -94,15 +94,47 @@ Note: in case of strange errors add option `-r` for recreation of environment
 tox -c pyproject.toml
 ```
 
-#### Parts of complete test suite
+#### List all defined test suites
+
+_(>= 3.8.2)_
+
+```bash
+tox list
+default environments:
+flake8                     -> Server: test code style
+isort                      -> Server: test import sort order
+mypy                       -> Server: test static types
+py_loglevel_info           -> Server: run 'pytest' with log level 'INFO'
+py_radicale_loglevel_info  -> Server: run 'pytest' with radicale on log level 'INFO'
+py_radicale_loglevel_trace -> Server: run 'pytest' with radicale on log level 'TRACE'
+py                         -> Server: run 'pytest' (incl. coverage report)
+integ_test                 -> Server+WebUI: run 'playwright' integration tests (with 'chromium')
+caldav_compat_test         -> Server: run caldav compatibility tests
+html5validator             -> WebUI: validate HTML
+
+additional environments:
+py_filesystem_vfat         -> Server: run 'pytest' with collection storage filesystem 'vfat' (on Linux)
+py_filesystem_vfat_utf8    -> Server: run 'pytest' with collection storage filesystem 'vfat+utf8' (on Linux)
+py_filesystem_hfsplus      -> Server: run 'pytest' with collection storage filesystem 'hfsplus' (on Linux)
+py_filesystem_ntfs         -> Server: run 'pytest' with collection storage filesystem 'ntfs' (on Linux)
+js                         -> WebUI: validate JavaScript
+```
+
+#### Select only test suites
 
 ```bash
 tox -c pyproject.toml -e flake8
 tox -c pyproject.toml -e isort
 tox -c pyproject.toml -e mypy
 tox -c pyproject.toml -e py
-tox -c pyproject.toml -e integ_test  # >= 3.7.0
-tox -c pyproject.toml -e html5validator  # >= 3.7.0
+tox -c pyproject.toml -e integ_test
+tox -c pyproject.toml -e html5validator
+```
+
+or combine some in one run
+
+```bash
+tox -c pyproject.toml -e flake8,isort,mypy
 ```
 
 #### There are more internal tests defined not executed automatically
@@ -121,10 +153,6 @@ tox -c pyproject.toml -e js  # >= 3.8.2
 ## Example for running test on a mounted VFAT system on Linux
 TEMP=/srv/vfat-coll/ pytest ...
 ```
-
-
-
-
 # Release
 
 ## Verifications
