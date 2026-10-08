@@ -204,18 +204,18 @@ git push
 git push --tags
 ```
 
+### Build RPMs for Fedora/EL
+
+Build RPMs for Fedora/EL: https://koji.fedoraproject.org/koji/packageinfo?packageID=16893
+
 ## Release
 
 ### Draft new release
 * Release title: VERSION (depending on changes)
 * Description: (copy part from CHANGELOG.md and sort by section)
-* Set it as pre-release until EL/Fedora RPMs are built
+* Set it as release (except it should be a pre-release)
 
 Note: in case something needs to be corrected, create a new tag `v$VERSION-SEQ` and change tag of release
-
-### Latest release
-
-After RPMs are successfully built, mark it as latest release
 
 ### Rebase major version
 
