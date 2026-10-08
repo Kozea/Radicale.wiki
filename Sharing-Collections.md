@@ -32,9 +32,12 @@ Flexible collection sharing is supported on any operating system by using intern
 
 # Static collection sharing per group
 
-_(>= 3.3.0)_
+_(>= 3.3.0)_ LDAP
+
+_(>= 3.8.0)_ LDAP / PAM / htgroup file
 
 See [LDAP-authentication section of Radicale's wiki](https://github.com/Kozea/Radicale/wiki/LDAP-authentication)
+
 
 # Static collection sharing per user
 
