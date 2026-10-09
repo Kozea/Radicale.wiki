@@ -28,4 +28,4 @@
 |**Category**|**Maintainers/Contributors**|
 |-|-|
 | main code | 2009-2017: [@liZe](https://github.com/liZe)<br>2017-2024: [@unrud](https://github.com/unrud) <br>2024-current: [@pbiering](https://github.com/pbiering) |
-| internal web pages |2023-2024 [@matthewhana](https://github.com/matthewhana) |
+| internal web pages |2023-2024: [@matthewhana](https://github.com/matthewhana) |
