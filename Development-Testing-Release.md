@@ -30,7 +30,7 @@ dnf install python3-ldap3 python3-waitress python3-pam python3-bcrypt python3-ar
 
 ```bash
 ## base tests
-dnf install python3-pytest python-tox python-typeguard python-flake8
+dnf install python3-pytest python-tox python-typeguard python-flake8 python3-isort python3-mypy
 ## integ_test (required by "chromium_headless_shell")
 dnf install mesa-libgbm
 ```
