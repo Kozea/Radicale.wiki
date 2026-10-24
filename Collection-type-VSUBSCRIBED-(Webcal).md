@@ -119,6 +119,7 @@ Note: there are no local items stored, client has to honor the URL given in `<CS
 
 (at least known)
 
-|**Name**|**support since**|
-|-|-|
-| DAVx5 (requires ICSx5) | ? |
+|**Name**|**Support since**|**Hints**|
+|-|-|-|
+| [DAVx5](https://www.davx5.com/) (Android) in combination with [ICSx5](https://icsx5.bitfire.at/) | ? |
+| [KashCal](https://github.com/KashCal/KashCal) (Android) | 2026.10.23 | [Issue#2299](https://github.com/Kozea/Radicale/issues/2299) |
