@@ -173,6 +173,13 @@ TEMP=/srv/vfat-coll/ pytest ...
 
 ### Files
 
+Pull latest changes from upstream
+
+```bash
+git pull
+```
+
+
 Define version
 
 ```bash
