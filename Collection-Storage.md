@@ -176,7 +176,7 @@ File location can be controlled by option `[sharing] database_path = <LOCATION>`
   └─[d] /radicale
     └─[d] /collections
       ├─[d] /collection-db
-      | ├─[f] /sharing.csv
+      | └─[f] /sharing.csv
       ¦
 ```
 
