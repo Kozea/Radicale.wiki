@@ -166,7 +166,9 @@ Content may be moved, otherwise lost and client will on next connection pull mor
 Since 3.7.0 there is the option share collection using internal dabase, either `csv` or `file` based. 
 
 
-# Example for "csv"
+### Example for "csv"
+
+File location can be controlled by option `[sharing] database_path = <LOCATION>`.
 
 ```
 [d] /var
@@ -179,7 +181,9 @@ Since 3.7.0 there is the option share collection using internal dabase, either `
 ```
 
 
-# Example for "files"
+### Example for "files"
+
+Base directory location can be controlled by option `[sharing] database_path = <LOCATION>`.
 
 ```
 [d] /var
