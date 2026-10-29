@@ -163,12 +163,11 @@ Content may be moved, otherwise lost and client will on next connection pull mor
 
 ## Database folder for collection sharing
 
-Since 3.7.0 there is the option share collection using internal dabase, either `csv` or `file` based. 
-
+Since 3.7.0 there is the option to share collection using internal database, either single `csv` or per share `file` based. 
 
 ### Example for "csv"
 
-File location can be controlled by option `[sharing] database_path = <LOCATION>`.
+File location can be controlled by option `[sharing] database_path = /var/lib/radicale/collections/collections-db/sharing.csv`.
 
 ```
 [d] /var
@@ -183,7 +182,7 @@ File location can be controlled by option `[sharing] database_path = <LOCATION>`
 
 ### Example for "files"
 
-Base directory location can be controlled by option `[sharing] database_path = <LOCATION>`.
+Base directory location can be controlled by option `[sharing] database_path = /var/lib/radicale/collections/collections-db`.
 
 ```
 [d] /var
