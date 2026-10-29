@@ -159,3 +159,41 @@ Content may be moved (in case of interest), otherwise historic data is lost
 #### Directory: .Radicale.cache/sync-token
 
 Content may be moved, otherwise lost and client will on next connection pull more data than usual if sync-token is used on client side
+
+
+## Database folder for collection sharing
+
+Since 3.7.0 there is the option share collection using internal dabase, either `csv` or `file` based. 
+
+
+# Example for "csv"
+
+```
+[d] /var
+└─[d] /lib
+  └─[d] /radicale
+    └─[d] /collections
+      ├─[d] /collection-db
+      | ├─[f] /sharing.csv
+      ¦
+```
+
+
+# Example for "files"
+
+```
+[d] /var
+└─[d] /lib
+  └─[d] /radicale
+    └─[d] /collections
+      ├─[d] /collection-db
+      | ├─[d] /map
+      | | ├[f] /ENCODED_SHARE-BY-MAP-1
+      | | ├[f] /ENCODED_SHARE-BY-MAP-2
+      | | ¦
+      | | 
+      | └─[d] /token
+      |    ├[f] /TOKEN-1
+      |    ├[f] /TOKEN-2
+      ¦    ¦
+```
