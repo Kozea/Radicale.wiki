@@ -107,12 +107,13 @@ mypy                       -> Server: test static types
 py_loglevel_info           -> Server: run 'pytest' with log level 'INFO'
 py_radicale_loglevel_info  -> Server: run 'pytest' with radicale on log level 'INFO'
 py_radicale_loglevel_trace -> Server: run 'pytest' with radicale on log level 'TRACE'
-py                         -> Server: run 'pytest' (incl. coverage report)
+py                         -> Server: run 'pytest'
 integ_test                 -> Server+WebUI: run 'playwright' integration tests (with 'chromium')
 caldav_compat_test         -> Server: run caldav compatibility tests
 html5validator             -> WebUI: validate HTML
 
 additional environments:
+py_coverage                -> Server: run 'pytest' (incl. coverage report)  # >= 3.9.1
 py_filesystem_vfat         -> Server: run 'pytest' with collection storage filesystem 'vfat' (on Linux)
 py_filesystem_vfat_utf8    -> Server: run 'pytest' with collection storage filesystem 'vfat+utf8' (on Linux)
 py_filesystem_hfsplus      -> Server: run 'pytest' with collection storage filesystem 'hfsplus' (on Linux)
