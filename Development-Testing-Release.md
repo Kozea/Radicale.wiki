@@ -96,10 +96,10 @@ tox -c pyproject.toml
 
 #### List all defined test suites
 
-_(>= 3.8.2)_
+>[!Note]
+> as of version: _3.9.1_
 
 ```bash
-tox list
 default environments:
 flake8                     -> Server: test code style
 isort                      -> Server: test import sort order
@@ -108,12 +108,12 @@ py_loglevel_info           -> Server: run 'pytest' with log level 'INFO'
 py_radicale_loglevel_info  -> Server: run 'pytest' with radicale on log level 'INFO'
 py_radicale_loglevel_trace -> Server: run 'pytest' with radicale on log level 'TRACE'
 py                         -> Server: run 'pytest'
-integ_test                 -> Server+WebUI: run 'playwright' integration tests (with 'chromium')
+integ_test                 -> Server+WebUI: run 'playwright' integration tests (with 'chromium', may require additional system libs, check with 'ldd `find .tox/ -name chrome-headless-shell` | grep found')
 caldav_compat_test         -> Server: run caldav compatibility tests
-html5validator             -> WebUI: validate HTML
+html5validator             -> WebUI: validate HTML (requires 'java', e.g. 'java-latest-openjdk-headless')
 
 additional environments:
-py_coverage                -> Server: run 'pytest' (incl. coverage report)  # >= 3.9.1
+py_coverage                -> Server: run 'pytest' (incl. coverage report)
 py_filesystem_vfat         -> Server: run 'pytest' with collection storage filesystem 'vfat' (on Linux)
 py_filesystem_vfat_utf8    -> Server: run 'pytest' with collection storage filesystem 'vfat+utf8' (on Linux)
 py_filesystem_hfsplus      -> Server: run 'pytest' with collection storage filesystem 'hfsplus' (on Linux)
