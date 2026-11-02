@@ -1,6 +1,6 @@
 # Development
- 
-(TODO)
+
+See [CONTRIBUTING.md](https://github.com/Kozea/Radicale/blob/master/CONTRIBUTING.md)
 
 # Github Workflows
 
@@ -58,7 +58,7 @@ flake8
 
 #### All defined tests
 
-```
+```bash
 pytest
 ```
 
@@ -67,7 +67,8 @@ pytest
 Option -k <pattern> can be used to select specific sub-tests
 
 Example:
-```
+
+```bash
 pytest radicale/tests/test_base.py -k test_overwrite_collection
 ```
 
@@ -150,10 +151,24 @@ tox -c pyproject.toml -e js  # >= 3.8.2
 
 #### Run tests on a different mounted file system
 
-```
+```bash
 ## Example for running test on a mounted VFAT system on Linux
 TEMP=/srv/vfat-coll/ pytest ...
 ```
+
+## Test coverage
+
+Check current test coverage using
+
+```bash
+## >= 3.9.1
+tox -e py_coverage
+...
+TOTAL                                                   11021   2170   5016    734    78%
+```
+
+Check adjusted/extended source file(s) and add additional test cases.
+
 # Release
 
 ## Verifications
