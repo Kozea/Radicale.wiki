@@ -17,4 +17,8 @@ Result retrieved with `tox -e py` (< 3.9.1) or `tox -e py_coverage` (>= 3.9.1)
 | 3.9.0 | 10481 | 2155 | 4784 | 687 | 78% |
 | 3.9.1.dev (in progress) | 11073 | 1782 | 5030 | 755 | 82% |
 
+## Coveralls
+
+-> [Coveralls/Radicale/master](https://coveralls.io/github/Kozea/Radicale?branch=master)
+
 
