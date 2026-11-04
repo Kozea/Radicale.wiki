@@ -6,7 +6,12 @@ Plugin _pytest-cov_ is used with _pytest_ to measure code test quality
 ## Code Test Coverage Status
 
 >[!Note]
-Result retrieved with `tox -e py` (< 3.9.1) or `tox -e py_coverage` (>= 3.9.1)
+Result retrieved with
+
+```bash
+tox -e py  ## < 3.9.1
+tox -e py_coverage  ##  >= 3.9.1
+```
 
 | **Version** | **Stmts** | **Miss** | **Branch** | **BrPart** | **Cover** |
 |-|-:|-:|-:|-:|-:|
