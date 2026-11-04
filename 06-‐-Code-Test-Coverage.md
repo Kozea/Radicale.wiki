@@ -1,0 +1,20 @@
+# Code Test Coverage
+
+>[!Note]
+Plugin _pytest-cov_ is used with _pytest_ to measure code test quality
+
+## Code Test Coverage Status
+
+>[!Note]
+Result retrieved with `tox -e py` (< 3.9.1) or `tox -e py_coverage` (>= 3.9.1)
+
+| **Version** | **Stmts** | **Miss** | **Branch** | **BrPart** | **Cover** |
+|-|-:|-:|-:|-:|-:|
+| 3.8.0 | 9991 | 2432 | 4510 | 689 | 74% |
+| 3.8.1 | 10039 | 2422 | 4536 | 685 | 74% |
+| 3.8.2 | 10363 | 2090 | 4736 | 687 | 78% |
+| 3.8.3 | 10364 | 2078 | 4736 | 686 | 78% |
+| 3.9.0 | 10481 | 2155 | 4784 | 687 | 78% |
+| 3.9.1.dev (in progress) | 11073 | 1782 | 5030 | 755 | 82% |
+
+
