@@ -158,16 +158,7 @@ TEMP=/srv/vfat-coll/ pytest ...
 
 ## Test coverage
 
-Check current test coverage using
-
-```bash
-## >= 3.9.1
-tox -e py_coverage
-...
-TOTAL                                                   11021   2170   5016    734    78%
-```
-
-Check adjusted/extended source file(s) and add additional test cases.
+-> [Wiki/Code-Test-Coverage](https://github.com/Kozea/Radicale/wiki/06-%E2%80%90-Code-Test-Coverage)
 
 # Release
 
