@@ -51,6 +51,9 @@ See also
 
 ## Installation
 
+>[!CAUTION]
+> Version < 3.9.0 are insecure and anyhow unsupported!
+
 ```
 # as root user
 apt-get install radicale
