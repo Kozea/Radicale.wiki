@@ -35,6 +35,7 @@ Recommendation: use Enterprise Linux instead -> https://github.com/Kozea/Radical
 See also
   * https://github.com/Kozea/Radicale/discussions/1686
   * https://github.com/Kozea/Radicale/discussions/2072
+  * https://github.com/Kozea/Radicale/issues/2338
 
 ## Packages
 
