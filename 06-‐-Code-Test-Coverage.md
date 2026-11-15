@@ -20,7 +20,8 @@ tox -e py_coverage  ##  >= 3.9.1
 | 3.8.2 | 10363 | 2090 | 4736 | 687 | 78% | +4% by [@oliviasculley](https://github.com/oliviasculley) |
 | 3.8.3 | 10364 | 2078 | 4736 | 686 | 78% | |
 | 3.9.0 | 10481 | 2155 | 4784 | 687 | 78% | |
-| 3.9.1.dev (in progress) | 11073 | 1782 | 5030 | 755 | 82% | +4% by [@pbiering](https://github.com/pbiering) |
+| 3.9.1 | 11121 | 1798 | 5050 | 761 | 82% | +4% by [@pbiering](https://github.com/pbiering) |
+| 3.9.2.dev (in progress) | 11129 | 1205 | 5052 | 694 | 87% | +5% by [@oliviasculley](https://github.com/oliviasculley) |
 
 ## Coveralls
 
