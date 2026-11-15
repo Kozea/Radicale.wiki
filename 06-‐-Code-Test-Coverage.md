@@ -26,5 +26,3 @@ tox -e py_coverage  ##  >= 3.9.1
 ## Coveralls
 
 -> [Coveralls/Radicale/master](https://coveralls.io/github/Kozea/Radicale?branch=master)
-
-
