@@ -101,6 +101,7 @@ tox -c pyproject.toml
 > as of version: _3.9.1_
 
 ```bash
+tox list
 default environments:
 flake8                     -> Server: test code style
 isort                      -> Server: test import sort order
