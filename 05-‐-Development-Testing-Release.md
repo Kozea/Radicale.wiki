@@ -4,6 +4,8 @@ See [CONTRIBUTING.md](https://github.com/Kozea/Radicale/blob/master/CONTRIBUTING
 
 # Github Workflows
 
+What GitHub Actions runs is in [CI and CD](https://github.com/Kozea/Radicale/blob/master/docs/ci.md).
+
 ## Issue with "Coveralls.io"
 
 `Error running coveralls: Could not submit coverage: 405 Client Error: Method Not Allowed for url: https://coveralls.io/api/v1/jobs`
@@ -163,108 +165,4 @@ TEMP=/srv/vfat-coll/ pytest ...
 
 # Release
 
-## Verifications
-
-* All last actions successfully executed
-* CHANGELOG.md is up-to-date
-* No important issues still pending
-* Local repository is up-to-date: `git pull`
-* All issues assigned to related milestone are closed
-
-## Preparation
-
-### Milestones
-
-* Update date of current milestone
-* Close current milestone
-* Create new milestone
-
-### Files
-
-Pull latest changes from upstream
-
-```bash
-git pull
-```
-
-
-Define version
-
-```bash
-VERSION="x.y.z"
-```
-
-| File | Action |
-|-|-|
-| CHANGELOG.md | replace `3.*.dev` with `$VERSION` |
-| setup.py.legacy | replace `3.*.dev` with `$VERSION` |
-| pyproject.toml | replace `3.*.dev` with `$VERSION` |
-
-Commit changes
-
-```bash
-git commit -a -m "Release $VERSION"
-```
-
-Create release tag
-
-```bash
-git tag v$VERSION
-```
-
-Push
-
-```bash
-git push
-git push --tags
-```
-
-### Build RPMs for Fedora/EL
-
-Build RPMs for Fedora/EL: https://koji.fedoraproject.org/koji/packageinfo?packageID=16893
-
-## Release
-
-### Draft new release
-* Release title: VERSION (depending on changes)
-* Description: (copy part from CHANGELOG.md and sort by section)
-* Set it as release (except it should be a pre-release)
-
-Note: in case something needs to be corrected, create a new tag `v$VERSION-SEQ` and change tag of release
-
-### Rebase major version
-
-* Rebase major version branch (currently "v3") with "master"
-
-```bash
-git checkout v3
-git rebase v$VERSION
-git push
-git checkout master
-```
-
-## Turn back master to devel
-
-Define version
-
-```bash
-VERSION_DEV="x.y.z"
-```
-
-| File | Action |
-|-|-|
-| CHANGELOG.md | add new section with `$VERSION_DEV.dev` |
-| setup.py.legacy | replace `$VERSION` with `$VERSION_DEV.dev` |
-| pyproject.toml | replace `$VERSION` with `$VERSION_DEV.dev` |
-
-Commit changes
-
-```bash
-git commit -a -m "Development $VERSION_DEV"
-```
-
-Push
-
-```bash
-git push
-```
+The release steps are in [docs/release.md](https://github.com/Kozea/Radicale/blob/master/docs/release.md).
