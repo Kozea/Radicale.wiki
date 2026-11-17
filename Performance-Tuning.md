@@ -46,6 +46,10 @@ Note: in case of running in a virtual machine, use of "virtio" device driver is 
 
 DO NOT USE on a shared filesystem in combination with a clustered "radicale" application as there is no locking synchronization currently existing between cluster members beside using lock files on filesystem.
 
+### filesystem sync
+
+Option `filesytem_fsync` = True` is default, setting to `False` may help for slow disks but can turn risky in case of system breakdown during PUT of whole collection (but replayed usually by client).
+
 ### Max age of sync token
 
 Option `max_sync_token_age` has default is 30 days
