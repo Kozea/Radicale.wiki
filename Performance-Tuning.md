@@ -48,7 +48,7 @@ DO NOT USE on a shared filesystem in combination with a clustered "radicale" app
 
 ### filesystem sync
 
-Option `filesytem_fsync` = True` is default, setting to `False` may help for slow disks but can turn risky in case of system breakdown during PUT of whole collection (but replayed usually by client).
+Option `filesytem_fsync = True` is default, setting to `False` may help for slow disks but can turn risky in case of system breakdown during PUT of whole collection (but replayed usually by client).
 
 ### Max age of sync token
 
