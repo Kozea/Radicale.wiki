@@ -93,8 +93,11 @@ PYTEST_RADICALE_LOGLEVEL=trace pytest -v --log-cli-level=5 --log-level 5 radical
 
 Note: in case of strange errors add option `-r` for recreation of environment
 
+>[!TIP]
+> Older versions of tox may require explict add of `-c pyproject.toml`
+
 ```bash
-tox -c pyproject.toml
+tox --fail-fast
 ```
 
 #### List all defined test suites
@@ -125,30 +128,54 @@ py_filesystem_ntfs         -> Server: run 'pytest' with collection storage files
 js                         -> WebUI: validate JavaScript
 ```
 
-#### Select only test suites
+#### Select only test particular test suite
 
 ```bash
-tox -c pyproject.toml -e flake8
-tox -c pyproject.toml -e isort
-tox -c pyproject.toml -e mypy
-tox -c pyproject.toml -e py
-tox -c pyproject.toml -e integ_test
-tox -c pyproject.toml -e html5validator
+tox -e flake8
+tox -e isort
+tox -e mypy
+tox -e py
+tox -e integ_test
+tox -e html5validator
 ```
 
 or combine some in one run
 
 ```bash
-tox -c pyproject.toml -e flake8,isort,mypy
+tox --fail-fast -e flake8,isort,mypy
 ```
 
-#### There are more internal tests defined not executed automatically
+#### Additional defined test suites
 
 Example:
 
 ```bash
 tox -c pyproject.toml -e js  # >= 3.8.2
 ```
+
+Or run predefined sets (by using labels)
+
+>[!Note]
+> introduced with _3.9.3_, as of version: _3.9.3_:
+
+```bash
+# example for all tests
+tox --fail-fast -m all
+# example for all extra tests
+tox --fail-fast -m extra
+# example for all file system related tests (requires sudo)
+tox --fail-fast -m fs
+# other examples
+tox --fail-fast -m caldav
+tox --fail-fast -m web
+```
+
+>[!TIP]
+> All configured labels can be dumped using
+> 
+> ```bash
+> tox config -e ALL -k labels
+> ```
 
 ### Hints
 
