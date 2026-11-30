@@ -35,12 +35,17 @@ TODO: add Ubuntu LTS
 | Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (EoSL)<br>3.11 -> 2026-05 (EoSL)<br>3.12 -> 2029-05 (LTS) (*8)<br> |
 | Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05 (EoSL)<br>3.12 -> 2027-04 |
 | Enterprise Linux 10 | 2032-05 | 3.12 -> 2035-05 (LTS) (*) | |
+| Ubuntu 22.04 | 2032-05 | 3.8  | 3.9 |
+| Ubuntu 24.04 | 2034-05 | 3.10 | 3.11 |
+| Ubuntu 26.04 | 2036-05 ? | ?? | ?? |
 
 (RP) https://access.redhat.com/solutions/6879401 (requires a valid subscription to access)
 
 (RA) https://access.redhat.com/support/policy/updates/rhel-app-streams-life-cycle
 
 (LTS) Long-Term-Support by Red Hat
+
+(U) https://ubuntu.com/about/release-cycle https://ubuntu.com/developers/docs/reference/availability/python/
 
 (*) Currently used for EPEL builds
 
