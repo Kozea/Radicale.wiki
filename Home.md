@@ -32,8 +32,8 @@ TODO: add Ubuntu LTS
 
 | **Linux LTS** | **EOSL** | **Python Version<br>"base" (RP)** | **Python Version<br>"stream" (RA)** |
 |-|-|-|-|
-| Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11<br>3.11 -> 2026-05<br>3.12 -> 2029-05 (LTS) (*8)<br> |
-| Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05<br>3.12 -> 2027-04 |
+| Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (EoSL)<br>3.11 -> 2026-05 (EoSL)<br>3.12 -> 2029-05 (LTS) (*8)<br> |
+| Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05 (EoSL)<br>3.12 -> 2027-04 |
 | Enterprise Linux 10 | 2032-05 | 3.12 -> 2035-05 (LTS) (*) | |
 
 (RP) https://access.redhat.com/solutions/6879401 (requires a valid subscription to access)
