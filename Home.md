@@ -28,8 +28,6 @@ See also
 
 #### Linux LTS Support
 
-TODO: add Ubuntu LTS
-
 | **Linux LTS** | **EOSL** | **Python Version<br>"base" (RP)** | **Python Version<br>"stream" (RA)** |
 |-|-|-|-|
 | Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (EoSL)<br>3.11 -> 2026-05 (EoSL)<br>3.12 -> 2029-05 (LTS) (*8)<br> |
