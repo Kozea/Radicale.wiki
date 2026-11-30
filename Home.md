@@ -28,7 +28,7 @@ See also
 
 #### Linux LTS Support
 
-| **Linux LTS** | **EOSL** | **Python Version<br>"base" EL: RP** | **Python Version<br>"stream/available" EL: RA** |
+| **Linux LTS** | **EOSL** | **Python Version<br>"base"<br>EL: RP** | **Python Version<br>"stream/available"<br>EL: RA** |
 |-|-|-|-|
 | Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (EoSL)<br>3.11 -> 2026-05 (EoSL)<br>3.12 -> 2029-05 (LTS) (*8)<br> |
 | Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05 (EoSL)<br>3.12 -> 2027-04 |
