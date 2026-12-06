@@ -28,14 +28,14 @@ See also
 
 #### Linux LTS Support
 
-| **Linux LTS** | **EOSL** | **Python Version<br>"base"<br>EL: RP** | **Python Version<br>"stream/available"<br>EL: RA** |
-|-|-|-|-|
-| Enterprise Linux 8 | 2029-05 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (EoSL)<br>3.11 -> 2026-05 (EoSL)<br>3.12 -> 2029-05 (LTS) (*8)<br> |
-| Enterprise Linux 9 | 2032-05 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05 (EoSL)<br>3.12 -> 2027-04 |
-| Enterprise Linux 10 | 2032-05 | 3.12 -> 2035-05 (LTS) (*) | |
-| Ubuntu 22.04 LTS | 2032-05 (U) | 3.8 (UP) | 3.9 (UP) |
-| Ubuntu 24.04 LTS | 2034-05 (U) | 3.10 (UP) | 3.11 (UP) |
-| Ubuntu 26.04 LTS | 2036-05 ? | ?? | ?? |
+| **Linux LTS** | **EOSL** | **Systemd<br>2026-12-06** | **Python Version<br>"base"<br>EL: RP** | **Python Version<br>"stream/available"<br>EL: RA** |
+|-|-|-|-|-|
+| Enterprise Linux 8 | 2029-05 | 239 | 3.6 -> 2029-05 | 3.8 -> 2023-05 (EoSL)<br>3.9 -> 2025-11 (EoSL)<br>3.11 -> 2026-05 (EoSL)<br>3.12 -> 2029-05 (LTS) (*8)<br> |
+| Enterprise Linux 9 | 2032-05 | 252 | 3.9 -> 2032-05 (LTS) (*) | 3.11 -> 2026-05 (EoSL)<br>3.12 -> 2027-04 |
+| Enterprise Linux 10 | 2032-05 | 257 | 3.12 -> 2035-05 (LTS) (*) | |
+| Ubuntu 22.04 LTS | 2032-05 (U) | ? | 3.8 (UP) | 3.9 (UP) |
+| Ubuntu 24.04 LTS | 2034-05 (U) | ? | 3.10 (UP) | 3.11 (UP) |
+| Ubuntu 26.04 LTS | 2036-05 ? | ? | ?? | ?? |
 
 (RP) https://access.redhat.com/solutions/6879401 (requires a valid subscription to access)
 
