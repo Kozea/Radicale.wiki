@@ -123,6 +123,7 @@ html5validator             -> WebUI: validate HTML (requires 'java', e.g. 'java-
 
 additional environments:
 py_coverage                -> Server: run 'pytest' (incl. coverage report)
+py_minimal                 -> Server: run 'pytest' (without extra modules)
 py_filesystem_vfat         -> Server: run 'pytest' with collection storage filesystem 'vfat' (on Linux)
 py_filesystem_vfat_utf8    -> Server: run 'pytest' with collection storage filesystem 'vfat+utf8' (on Linux)
 py_filesystem_hfsplus      -> Server: run 'pytest' with collection storage filesystem 'hfsplus' (on Linux)
