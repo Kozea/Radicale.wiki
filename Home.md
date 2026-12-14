@@ -108,3 +108,7 @@ sed -i 's|libpass[^"]*|passlib|' setup.py.legacy
 # Clients
 
 - [[Client Status]]
+
+# Extensions/Helpers (external)
+
+- [Calendar portal for Radicale](https://github.com/lianergoist/caldav)
