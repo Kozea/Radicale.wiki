@@ -105,30 +105,30 @@ tox --fail-fast
 #### List all defined test suites
 
 >[!Note]
-> as of version: _3.9.1_
+> as of version: _3.9.4_
 
 ```bash
-tox list
 default environments:
-flake8                     -> Server: test code style
-isort                      -> Server: test import sort order
-mypy                       -> Server: test static types
-py_loglevel_info           -> Server: run 'pytest' with log level 'INFO'
-py_radicale_loglevel_info  -> Server: run 'pytest' with radicale on log level 'INFO'
-py_radicale_loglevel_trace -> Server: run 'pytest' with radicale on log level 'TRACE'
-py                         -> Server: run 'pytest'
-integ_test                 -> Server+WebUI: run 'playwright' integration tests (with 'chromium', may require additional system libs, check with 'ldd `find .tox/ -name chrome-headless-shell` | grep found')
-caldav_compat_test         -> Server: run caldav compatibility tests
-html5validator             -> WebUI: validate HTML (requires 'java', e.g. 'java-latest-openjdk-headless')
+flake8                       -> Server: test code style
+isort                        -> Server: test import sort order
+mypy                         -> Server: test static types
+py_loglevel_info             -> Server: run 'pytest' with log level 'INFO'
+py_radicale_loglevel_info    -> Server: run 'pytest' with radicale on log level 'INFO'
+py_radicale_loglevel_trace   -> Server: run 'pytest' with radicale on log level 'TRACE'
+py                           -> Server: run 'pytest'
+integ_test                   -> Server+WebUI: run 'playwright' integration tests (with 'chromium', may require additional system libs, check with 'ldd `find .tox/ -name chrome-headless-shell` | grep found')
+caldav_compat_test           -> Server: run caldav compatibility tests
+html5validator               -> WebUI: validate HTML (requires 'java', e.g. 'java-latest-openjdk-headless')
 
 additional environments:
-py_coverage                -> Server: run 'pytest' (incl. coverage report)
-py_minimal                 -> Server: run 'pytest' (without extra modules)
-py_filesystem_vfat         -> Server: run 'pytest' with collection storage filesystem 'vfat' (on Linux)
-py_filesystem_vfat_utf8    -> Server: run 'pytest' with collection storage filesystem 'vfat+utf8' (on Linux)
-py_filesystem_hfsplus      -> Server: run 'pytest' with collection storage filesystem 'hfsplus' (on Linux)
-py_filesystem_ntfs         -> Server: run 'pytest' with collection storage filesystem 'ntfs' (on Linux)
-js                         -> WebUI: validate JavaScript
+py_coverage                  -> Server: run 'pytest' (incl. coverage report)
+py_minimal                   -> Server: run 'pytest' (without extra modules)
+py_radicale_loglevel_warning -> Server: run 'pytest' with radicale on log level 'WARNING'
+py_filesystem_vfat           -> Server: run 'pytest' with collection storage filesystem 'vfat' (on Linux)
+py_filesystem_vfat_utf8      -> Server: run 'pytest' with collection storage filesystem 'vfat+utf8' (on Linux)
+py_filesystem_hfsplus        -> Server: run 'pytest' with collection storage filesystem 'hfsplus' (on Linux)
+py_filesystem_ntfs           -> Server: run 'pytest' with collection storage filesystem 'ntfs' (on Linux)
+js                           -> WebUI: validate JavaScript
 ```
 
 #### Select only test particular test suite
@@ -187,6 +187,14 @@ tox --fail-fast -m web
 ```bash
 ## Example for running test on a mounted VFAT system on Linux
 TEMP=/srv/vfat-coll/ pytest ...
+```
+#### Run a specific test with tox
+
+(_>= 3.9.4_)
+
+```bash
+## Example
+tox -e py_filesystem_hfsplus -- radicale/tests/test_cov_sharing.py -k test_api_update_delete_toggle_results -vv --log-cli-level=5 --log-level 5
 ```
 
 ## Test coverage
