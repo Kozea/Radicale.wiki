@@ -112,3 +112,4 @@ sed -i 's|libpass[^"]*|passlib|' setup.py.legacy
 # Extensions/Helpers (external)
 
 - [Calendar portal for Radicale](https://github.com/lianergoist/caldav)
+- [Radicale UI and admin backend (alternative)](https://github.com/Cosmekaili-creator/RadUI)
