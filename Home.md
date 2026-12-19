@@ -58,7 +58,7 @@ See also
 | **Module** | **Version** | **URL** | **Comment** | **Dependencies** | **Radicale<br>Version** |
 |-|-|-|-|-|-|
 | vobject | >= 0.9.6 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | | < 3.9.4 |
-| vobject | >= 0.9.8 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | | >= 3.9.4 |
+| vobject | >= 0.9.8<br>< 1.0.0 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | | >= 3.9.4 |
 | pytz | | https://pypi.org/project/pytz/ | required for timezone conversion by vobject | | |
 | defusedxml | >= 0.6.0 | https://pypi.org/project/defusedxml/ | | |
 | passlib(original) | >= 1.7.2 | https://pypi.org/project/passlib/ | https://foss.heptapod.net/python-libs/passlib<br>_(stale since 2020 but still supported)_ | bcrypt < 5.0.0 | < 3.6.0 | 
