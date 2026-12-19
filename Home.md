@@ -57,12 +57,13 @@ See also
 
 | **Module** | **Version** | **URL** | **Comment** | **Dependencies** | **Radicale<br>Version** |
 |-|-|-|-|-|-|
-| vobject | >= 0.9.6 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | | |
+| vobject | >= 0.9.6 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | | < 3.9.4 |
+| vobject | >= 0.9.8 | https://pypi.org/project/vobject/ | Github: https://github.com/py-vobject/vobject<br>_(successor of https://github.com/eventable/vobject)_  | | >= 3.9.4 |
 | pytz | | https://pypi.org/project/pytz/ | required for timezone conversion by vobject | | |
 | defusedxml | >= 0.6.0 | https://pypi.org/project/defusedxml/ | | |
 | passlib(original) | >= 1.7.2 | https://pypi.org/project/passlib/ | https://foss.heptapod.net/python-libs/passlib<br>_(stale since 2020 but still supported)_ | bcrypt < 5.0.0 | < 3.6.0 | 
 | passlib(libpass) | >= 1.9.3 | https://pypi.org/project/libpass/ | Github: https://github.com/notypecheck/passlib | bcrypt >= 5.0.0 | >= 3.6.0 |
-| passlib(takeover) | >= 1.9.5 | https://pypi.org/project/passlib/ | Github: https://github.com/notypecheck/passlib | bcrypt >= 5.0.0 | >= 3.9.3 ?? (breaks support Python < 3.11) |
+| passlib(takeover) | >= 1.9.6 | https://pypi.org/project/passlib/ | Github: https://github.com/notypecheck/passlib | bcrypt >= 5.0.0 | >= 3.9.3 |
 | bcrypt | >= 4.0.0<br>< 5.0.0 | https://pypi.org/project/bcrypt/ | required in case of `htpasswd` file using authentication using _bcrypt_ hashes | (1) | |
 | bcrypt | >= 5.0.0 | https://pypi.org/project/bcrypt/ | required in case of `htpasswd` file user authentication using _bcrypt_ hashes |  passlib(libpass) >= 1.9.3 | >= 3.6.0 |
 | argon2-cffi | >= 21.3.0 ??? | https://pypi.org/project/argon2-cffi/ | required in case of `htpasswd` file user authentication using _argon2_ hashes | | >= 3.5.3 |
