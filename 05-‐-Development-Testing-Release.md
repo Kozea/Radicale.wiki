@@ -159,9 +159,11 @@ tox -c pyproject.toml -e js  # >= 3.8.2
 Or run predefined sets (by using labels)
 
 >[!Note]
-> introduced with _3.9.3_, as of version: _3.9.3_:
+> introduced with _3.9.3_, as of version: _3.9.4_:
 
 ```bash
+# example for minimum tests (>= 3.9.4)
+tox --fail-fast -m min
 # example for all tests
 tox --fail-fast -m all
 # example for all extra tests
