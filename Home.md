@@ -71,7 +71,10 @@ See also
 | ldap3 | >= ? | https://pypi.org/project/ldap3/ | required for user authentication via LDAP | | >= 3.3.0 |
 | pam | >= 2.0.2 | https://pypi.org/project/python-pam/ | required for user authentication via PAM | | >= 3.4.2 |
 | packaging | | https://pypi.org/project/packaging/ | required for module version checks | | >= 3.6.0 |
-| datetime| | https://pypi.org/project/pytz/ | required for timezone conversion
+| requests | | https://pypi.org/project/requests/ | required for user authentication via OAUTH2 | | >= 3.5.0 |
+| datetime| | https://pypi.org/project/pytz/ | required for timezone conversion | | |
+| hypercorn | >= 0.17 | https://pypi.org/project/hypercorn/ | alternative internal webserver | | >= 3.9.0 |
+| cheroot | >= 8.5.0 | https://pypi.org/project/cheroot/ | alternative internal webserver | | >= 3.9.0  |
 
 (1) in case bcrypt < 5.0.0 and radicale >= 3.6.0 is used one can downgrade/revert dependency change by
 ```
