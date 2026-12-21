@@ -11,8 +11,9 @@ One can spread donations over individual developers / maintainers / contributors
 
 * https://github.com/Kozea/Radicale/graphs/contributors
 * [Maintainers/Contributors](https://github.com/Kozea/Radicale/wiki/04-%E2%80%90-Maintainers-Contributors)
+  * [@pbiering](https://github.com/pbiering): sponsoring for Mistral's "Vibe Pro" would be helpful
 
-Ask selected individuals about destination of donation
+Ask selected individuals about destination of donation.
 
 # Donation to dependencies
 
