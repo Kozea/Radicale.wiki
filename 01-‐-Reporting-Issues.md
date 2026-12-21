@@ -4,9 +4,10 @@ Before reporting a new issue, please:
 
 * Validate item with
   * ICS: https://icalendar.org/validator.html
-  * VCF: no online validator known so far, but see for offline validators
-    * https://github.com/EBIvariation/vcf-validator
-    * https://gitlab.com/engmark/vcard/
+  * VCF: https://vcardvalidator.org/
+    * offline validators
+      * https://github.com/EBIvariation/vcf-validator
+      * https://gitlab.com/engmark/vcard/
   * If unsucessful, check what kind of software has generated the item and check for update/issues here
   * If successful, since 3.6.0 a particular item can be verified with (**Check whether it can be reproduced with latest version of server software**)
 ```
