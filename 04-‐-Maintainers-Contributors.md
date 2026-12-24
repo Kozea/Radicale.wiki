@@ -14,6 +14,7 @@
 | authentication/dovecot | [@sysnux](https://github.com/sysnux) |
 | hook/rabbitmq | [@freakmaxi](https://github.com/freakmaxi) |
 | hook/email | [@nwithan8](https://github.com/nwithan8) |
+| hook/email/itip | [@squijello](https://github.com/squijello) |
 | Docker images | [@kalsi-avneet](https://github.com/kalsi-avneet) |
 | RPMs for Fedora/EPEL | [@pbiering](https://github.com/pbiering) |
 
