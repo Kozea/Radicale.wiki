@@ -72,7 +72,8 @@ See also
 | pam | >= 2.0.2 | https://pypi.org/project/python-pam/ | required for user authentication via PAM | | >= 3.4.2 |
 | packaging | | https://pypi.org/project/packaging/ | required for module version checks | | >= 3.6.0 |
 | requests | | https://pypi.org/project/requests/ | required for user authentication via OAUTH2 | | >= 3.5.0 |
-| datetime| | https://pypi.org/project/pytz/ | required for timezone conversion | | |
+| datetime|  | https://pypi.org/project/pytz/ | required for timezone conversion | | |
+| datetime| >=2.7.0 | https://pypi.org/project/pytz/ | required for timezone conversion | | >= 3.9.5 |
 | hypercorn | >= 0.17 | https://pypi.org/project/hypercorn/ | alternative internal webserver | | >= 3.9.0 |
 | cheroot | >= 8.5.0 | https://pypi.org/project/cheroot/ | alternative internal webserver | | >= 3.9.0  |
 
